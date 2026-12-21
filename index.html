@@ -3,937 +3,880 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>Newtons Ai & Hospitals | AI App for Doctors & Hospital Management Software (HMS)</title>
-    <meta name="description" content="Simple AI assistant for doctors and automatic Hospital Management Software (HMS) with AI Scribe by Newtons Ai & Hospitals.">
-    <meta name="keywords" content="Newtons Ai, Newtons Hospitals, AI Doctor App, Hospital Management Software, HMS, AI Scribe, Hospital Software, Clinic Software, Medical AI">
+    <title>Newtons Ai & Hospitals | Hospital Management Software (HMS) & AI App for Doctors</title>
+    <meta name="description" content="Automatic Hospital Management Software (HMS) with AI Scribe, Doctor's AI App, and specialist care for Diabetes, Hypertension, Rheumatoid Arthritis, Anemia, CKD & Heart Failure across 5 centers in AP & Telangana.">
+    <meta name="keywords" content="Hospital Management Software, HMS, AI Scribe, Hospital Software, Newtons Ai, Newtons Hospitals, Dr. Shiva Kolli, Nandigama, Madhira, Kanchikacherla, Jaggayyapeta, Chandarlapadu, Diabetes, CKD, Heart Failure, AI Doctor App, Clinic Software">
     <meta name="author" content="Newtons Ai & Hospitals">
-    <meta property="og:title" content="Newtons Ai & Hospitals | AI App for Doctors & Hospital Management Software (HMS)">
-    <meta property="og:description" content="Simple AI tools for doctors and automatic software with AI Scribe for hospitals and clinics.">
+    <meta property="og:title" content="Newtons Ai & Hospitals | Hospital Management Software (HMS) & AI App for Doctors">
+    <meta property="og:description" content="Automatic HMS with AI Scribe, Doctor's AI App, and 5 hospital centers in Andhra Pradesh & Telangana led by Dr. Shiva Kolli.">
     <meta property="og:image" content="logo.png">
     <meta property="og:url" content="https://dr.newtons.in">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Newtons Ai & Hospitals">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Newtons Ai & Hospitals | AI App for Doctors & Hospital Management Software (HMS)">
-    <meta name="twitter:description" content="Simple AI tools for doctors and automatic software with AI Scribe for hospitals and clinics.">
+    <meta name="twitter:title" content="Newtons Ai & Hospitals | Hospital Management Software (HMS) & AI App for Doctors">
+    <meta name="twitter:description" content="Automatic HMS with AI Scribe, Doctor's AI App, and 5 hospital centers in Andhra Pradesh & Telangana.">
     <meta name="twitter:image" content="logo.png">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      "name": "Newtons Ai & Hospitals",
-      "operatingSystem": "Android, iOS, Web",
-      "applicationCategory": "MedicalApplication",
-      "offers": { "@type": "Offer", "price": "500", "priceCurrency": "INR" },
-      "description": "AI assistant for doctors and automatic hospital management software (HMS) with AI Scribe by Newtons Ai & Hospitals.",
-      "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "ratingCount": "120" }
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "Newtons Ai & Hospitals HMS",
+          "operatingSystem": "Android, iOS, Web",
+          "applicationCategory": "MedicalApplication",
+          "offers": { "@type": "Offer", "price": "990", "priceCurrency": "INR" },
+          "description": "Automatic hospital management software (HMS) with AI Scribe and AI assistant for doctors by Newtons Ai & Hospitals.",
+          "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "ratingCount": "120" }
+        },
+        {
+          "@type": "MedicalOrganization",
+          "name": "Newtons Ai & Hospitals",
+          "url": "https://dr.newtons.in",
+          "telephone": "+916363111328",
+          "email": "shiva@newtons.in",
+          "areaServed": ["Andhra Pradesh", "Telangana"],
+          "medicalSpecialty": ["Diabetes", "Hypertension", "Rheumatoid Arthritis", "Anemia", "Chronic Kidney Disease", "Heart Failure"],
+          "department": [
+            { "@type": "Hospital", "name": "Newtons Hospitals - Nandigama Branch", "address": "Kaalavakatta Road, Near KVR College, Nandigama 521185, AP" },
+            { "@type": "Hospital", "name": "Newtons Hospitals - Madhira Branch", "address": "Main Road, Madhira, Telangana" },
+            { "@type": "Hospital", "name": "Newtons Hospitals - Kanchikacherla Branch", "address": "Newtons AI & Hospitals, Kanchikacherla, AP" },
+            { "@type": "Hospital", "name": "Newtons Hospitals - Jaggayyapeta Branch", "address": "Town Center, Jaggayyapeta, Andhra Pradesh" },
+            { "@type": "Hospital", "name": "Newtons Hospitals - Chandarlapadu Branch", "address": "Main Road, Chandarlapadu, Andhra Pradesh 521182" }
+          ]
+        }
+      ]
     }
     </script>
     <link rel="icon" href="logo.png" type="image/png">
     <link rel="apple-touch-icon" href="logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://hms.newtons.in">
+    <link rel="dns-prefetch" href="https://hms.newtons.in">
     <link rel="preconnect" href="https://app.newtons.in">
     <link rel="dns-prefetch" href="https://app.newtons.in">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
 
     <style>
+        /* ========== GRANITE (LIGHT) THEME ========== */
         :root {
-            --bg: #f8fafc;
+            --bg: #f4f5f6;
             --surface: #ffffff;
-            --surface-2: #f1f5f9;
-            --text-main: #0f172a;
-            --text-muted: #64748b;
-            --heading: #0f172a;
-            --border: #e2e8f0;
-            --primary: #2563eb;
-            --secondary: #059669;
-            --accent-purple: #7c3aed;
-            --accent-purple-light: #ede9fe;
-            --accent-orange: #ea580c;
-            --accent-orange-light: #fff7ed;
-            --primary-rgb: 37, 99, 235;
-            --secondary-rgb: 5, 150, 105;
-            --purple-rgb: 124, 58, 237;
-            --orange-rgb: 234, 88, 12;
-            --shadow-color: 226, 232, 240;
-            --glow-purple: rgba(124, 58, 237, 0.15);
-            --glow-orange: rgba(234, 88, 12, 0.15);
-            --glow-primary: rgba(37, 99, 235, 0.15);
-            --glow-green: rgba(5, 150, 105, 0.15);
-            --radius-md: 14px;
-            --radius-lg: 20px;
-            --radius-xl: 26px;
-            --nav-height: 72px;
-            --container: 1200px;
-            --ease: cubic-bezier(0.25, 0.8, 0.25, 1);
-            --mobile-px: 0.75rem;
+            --surface-2: #e9ebef;
+            --text-main: #1f242c;
+            --text-muted: #5a6270;
+            --heading: #13171d;
+            --border: #d5d9e0;
+            --border-strong: #b8bfc9;
+            --accent: #22272f;
+            --accent-hover: #111419;
+            --accent-fg: #ffffff;
+            --tonal-bg: #e6e9ee;
+            --tonal-bg-hover: #dadfe6;
+            --tonal-fg: #1f242c;
+            --shadow-sm: 0 1px 2px rgba(15, 20, 28, 0.05);
+            --shadow-md: 0 6px 20px rgba(15, 20, 28, 0.06);
+            --radius-sm: 8px;
+            --radius-md: 12px;
+            --nav-height: 64px;
+            --container: 1120px;
+            --ease: ease;
         }
 
+        /* ========== GRAPHITE (DARK) THEME ========== */
         body.dark-theme {
-            --bg: #0a0e1a;
-            --surface: #111827;
-            --surface-2: #1e293b;
-            --text-main: #f1f5f9;
-            --text-muted: #94a3b8;
-            --heading: #f8fafc;
-            --border: #1e293b;
-            --primary: #3b82f6;
-            --primary-rgb: 59, 130, 246;
-            --shadow-color: 0, 0, 0;
-            --accent-purple-light: rgba(124, 58, 237, 0.15);
-            --accent-orange-light: rgba(234, 88, 12, 0.15);
-            --glow-purple: rgba(124, 58, 237, 0.25);
-            --glow-orange: rgba(234, 88, 12, 0.25);
-            --glow-primary: rgba(59, 130, 246, 0.25);
-            --glow-green: rgba(5, 150, 105, 0.25);
+            --bg: #101215;
+            --surface: #171a1f;
+            --surface-2: #21252c;
+            --text-main: #e5e8ec;
+            --text-muted: #98a0ac;
+            --heading: #f4f6f8;
+            --border: #2a2f38;
+            --border-strong: #3e4552;
+            --accent: #e5e8ec;
+            --accent-hover: #ffffff;
+            --accent-fg: #101215;
+            --tonal-bg: #23272f;
+            --tonal-bg-hover: #2d333d;
+            --tonal-fg: #f0f2f5;
+            --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+            --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.28);
         }
 
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-        
-        html { 
-            scroll-behavior: smooth; 
-            scroll-padding-top: calc(var(--nav-height) + 16px); 
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: calc(var(--nav-height) + 16px);
         }
 
         body {
             font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
             background: var(--bg);
             color: var(--text-main);
-            line-height: 1.7;
+            line-height: 1.65;
             font-size: 16px;
-            transition: background 0.4s var(--ease), color 0.4s var(--ease);
+            transition: background-color 0.2s var(--ease), color 0.2s var(--ease);
             overflow-x: hidden;
             -webkit-font-smoothing: antialiased;
         }
 
-        :focus-visible {
-            outline: 2px solid var(--primary);
-            outline-offset: 3px;
+        :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+        h1, h2, h3, h4 { color: var(--heading); line-height: 1.2; font-weight: 700; letter-spacing: -0.02em; }
+        h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); }
+        h3 { font-size: 1.18rem; }
+        p { color: var(--text-muted); margin-bottom: 0.75rem; }
+        a { color: var(--heading); text-decoration: none; transition: color 0.15s var(--ease); }
+
+        .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+        .container { width: 100%; max-width: var(--container); margin: 0 auto; padding: 0 clamp(1.25rem, 4vw, 2rem); }
+        section { padding: clamp(3.5rem, 6vw, 5rem) 0; }
+        .bg-surface { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+
+        .inline-link {
+            color: var(--heading);
+            font-weight: 600;
+            border-bottom: 1px solid var(--border-strong);
+            transition: border-color 0.15s var(--ease);
         }
-
-        h1, h2, h3, h4 { color: var(--heading); line-height: 1.15; font-weight: 800; }
-        h2 { font-size: clamp(2rem, 4vw, 3rem); letter-spacing: -0.02em; }
-        h3 { font-size: 1.35rem; letter-spacing: -0.01em; }
-        p { color: var(--text-muted); margin-bottom: 1rem; }
-        a { color: var(--primary); text-decoration: none; transition: color 0.25s var(--ease); }
-
-        .container { width: 100%; max-width: var(--container); margin: 0 auto; padding: 0 clamp(1.25rem, 5vw, 2.5rem); }
-        section { padding: clamp(4.5rem, 8vw, 7rem) 0; position: relative; }
-        .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
-
-        body::before {
-            content: '';
-            position: fixed;
-            inset: 0;
-            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
-            pointer-events: none;
-            z-index: 9999;
-            opacity: 0.35;
-            transform: translateZ(0);
-            backface-visibility: hidden;
-        }
-        body.dark-theme::before { opacity: 0.12; }
+        .inline-link:hover { border-color: var(--heading); }
 
         /* ========== BUTTONS ========== */
         .btn {
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            gap: 0.55rem;
-            padding: 0.85rem 1.8rem;
-            border-radius: 50px;
+            gap: 0.5rem;
+            padding: 0.76rem 1.35rem;
+            border-radius: var(--radius-sm);
             font-weight: 600;
-            font-size: 1rem;
-            transition: transform 0.25s var(--ease), box-shadow 0.25s var(--ease), background 0.25s var(--ease), color 0.25s var(--ease), border-color 0.25s var(--ease);
+            font-size: 0.92rem;
+            line-height: 1.2;
             cursor: pointer;
-            border: 2px solid transparent;
-            position: relative;
-            overflow: hidden;
+            border: 1px solid transparent;
+            transition: background-color 0.15s var(--ease), border-color 0.15s var(--ease), color 0.15s var(--ease);
             white-space: nowrap;
-            letter-spacing: -0.01em;
-            will-change: transform;
             -webkit-tap-highlight-color: transparent;
-            user-select: none;
+            font-family: inherit;
         }
-        .btn::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: linear-gradient(135deg, rgba(255,255,255,0.2), transparent);
-            opacity: 0;
-            transition: opacity 0.25s;
-        }
-
-        @media (hover: hover) {
-            .btn:hover::before { opacity: 1; }
-            .btn-doc:hover { transform: translate3d(0, -3px, 0) scale(1.02); box-shadow: 0 8px 30px var(--glow-green); color: white; }
-            .btn-hosp:hover { transform: translate3d(0, -3px, 0) scale(1.02); box-shadow: 0 8px 30px var(--glow-orange); color: white; }
-            .btn-patient:hover { transform: translate3d(0, -3px, 0) scale(1.02); box-shadow: 0 8px 30px var(--glow-purple); color: white; }
-            .btn-outline:hover { border-color: var(--primary); color: var(--primary); transform: translate3d(0, -2px, 0); box-shadow: 0 4px 16px var(--glow-primary); }
-            .btn-franchise:hover { transform: translate3d(0, -3px, 0) scale(1.02); box-shadow: 0 8px 30px rgba(0,0,0,0.25); color: var(--bg); }
-        }
-
-        .btn:active {
-            transform: scale(0.98);
-        }
-
-        .btn-doc {
-            background: linear-gradient(135deg, var(--secondary), #0d9488);
-            color: white;
-            box-shadow: 0 4px 20px var(--glow-green);
-        }
-
-        .btn-hosp {
-            background: linear-gradient(135deg, var(--accent-orange), #dc2626);
-            color: white;
-            box-shadow: 0 4px 20px var(--glow-orange);
-        }
-
-        .btn-patient {
-            background: linear-gradient(135deg, var(--accent-purple), #9333ea);
-            color: white;
-            box-shadow: 0 4px 20px var(--glow-purple);
-        }
-
-        .btn-outline {
-            background: var(--surface);
-            color: var(--text-main);
-            border: 1.5px solid var(--border);
-            box-shadow: 0 2px 8px rgba(var(--shadow-color), 0.2);
-            font-size: 0.88rem;
-            padding: 0.6rem 1.2rem;
-        }
-        body.dark-theme .btn-outline { background: rgba(255,255,255,0.05); border-color: rgba(255,255,255,0.1); }
-
-        .btn-download-text {
-            border-color: rgba(var(--primary-rgb), 0.35);
-        }
-        .btn-download-text .highlight-target,
-        .btn-download-text i {
-            color: var(--primary);
-            font-weight: 800;
-        }
-        body.dark-theme .btn-download-text {
-            border-color: rgba(59, 130, 246, 0.4);
-        }
-        body.dark-theme .btn-download-text .highlight-target,
-        body.dark-theme .btn-download-text i {
-            color: #3b82f6;
-        }
-
-        .btn-franchise {
-            background: var(--heading);
-            color: var(--bg);
-            font-size: 1.05rem;
-            padding: 1rem 2.4rem;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
-        }
-        body.dark-theme .btn-franchise { background: white; color: #0a0e1a; }
-        body.dark-theme .btn-franchise:hover { color: #0a0e1a; }
+        .btn-sm { padding: 0.5rem 0.95rem; font-size: 0.84rem; }
+        .btn-primary { background: var(--accent); color: var(--accent-fg); box-shadow: var(--shadow-sm); }
+        .btn-primary:hover { background: var(--accent-hover); color: var(--accent-fg); }
+        .btn-secondary { background: var(--tonal-bg); color: var(--tonal-fg); border-color: var(--border); }
+        .btn-secondary:hover { background: var(--tonal-bg-hover); border-color: var(--border-strong); color: var(--heading); }
+        .btn-outline { background: var(--surface); color: var(--text-main); border-color: var(--border); }
+        .btn-outline:hover { border-color: var(--border-strong); background: var(--surface-2); color: var(--heading); }
 
         /* ========== HEADER ========== */
         header {
             position: fixed;
-            top: 0; width: 100%; z-index: 1000;
+            top: 0; left: 0; right: 0;
+            z-index: 1000;
             height: var(--nav-height);
-            background: rgba(248, 250, 252, 0.85);
-            backdrop-filter: blur(20px) saturate(1.8);
-            -webkit-backdrop-filter: blur(20px) saturate(1.8);
-            border-bottom: 1px solid rgba(0,0,0,0.06);
-            transition: box-shadow 0.3s var(--ease), background-color 0.3s var(--ease);
-            transform: translateZ(0);
+            background: var(--surface);
+            border-bottom: 1px solid var(--border);
+            transition: box-shadow 0.2s var(--ease);
         }
-        body.dark-theme header { background: rgba(10, 14, 26, 0.88); border-bottom-color: rgba(255,255,255,0.06); }
-        header.scrolled { box-shadow: 0 4px 30px rgba(var(--shadow-color), 0.12); }
+        header.scrolled { box-shadow: var(--shadow-sm); }
 
         .header-inner { display: flex; justify-content: space-between; align-items: center; height: 100%; }
 
         .logo {
-            font-size: 1.25rem; font-weight: 900; color: var(--primary);
-            display: flex; align-items: center; gap: 10px; letter-spacing: -0.02em;
-        }
-        .logo .brand-suffix {
-            color: var(--text-main);
+            font-size: 1.02rem;
             font-weight: 700;
+            color: var(--heading);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            letter-spacing: -0.02em;
+            flex-shrink: 0;
         }
-        body.dark-theme .logo .brand-suffix {
-            color: #f1f5f9;
-        }
-        .logo img { height: 36px; width: 36px; border-radius: 10px; box-shadow: 0 2px 8px rgba(var(--primary-rgb), 0.15); object-fit: contain; }
+        .logo .brand-suffix { color: var(--text-muted); font-weight: 500; }
+        .logo img { height: 30px; width: 30px; border-radius: 7px; object-fit: contain; }
 
-        .nav-links { display: flex; gap: 0.3rem; list-style: none; }
+        .nav-links { display: flex; gap: 0.2rem; list-style: none; }
         .nav-links a {
-            font-weight: 500; color: var(--text-muted); font-size: 0.92rem;
-            padding: 0.5rem 1rem; border-radius: 10px; transition: color 0.2s var(--ease), background-color 0.2s var(--ease);
+            font-weight: 500;
+            color: var(--text-muted);
+            font-size: 0.88rem;
+            padding: 0.4rem 0.72rem;
+            border-radius: var(--radius-sm);
+            transition: color 0.15s var(--ease), background-color 0.15s var(--ease);
         }
-        .nav-links a:hover, .nav-links a.active { color: var(--primary); background: rgba(var(--primary-rgb), 0.08); }
+        .nav-links a:hover, .nav-links a.active { color: var(--heading); background: var(--surface-2); }
 
-        .header-actions { display: flex; gap: 0.5rem; align-items: center; }
+        .header-actions { display: flex; gap: 0.25rem; align-items: center; }
         .icon-btn {
-            background: transparent; border: none; color: var(--text-muted);
-            font-size: 1.15rem; cursor: pointer; padding: 10px; border-radius: 12px;
-            transition: background-color 0.2s var(--ease), color 0.2s var(--ease), transform 0.2s var(--ease);
-            display: flex; align-items: center; justify-content: center;
+            background: transparent;
+            border: 1px solid transparent;
+            color: var(--text-muted);
+            font-size: 0.96rem;
+            cursor: pointer;
+            width: 36px;
+            height: 36px;
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background-color 0.15s var(--ease), color 0.15s var(--ease);
         }
-        .icon-btn:hover { background: rgba(var(--primary-rgb), 0.1); color: var(--primary); transform: scale(1.05); }
+        .icon-btn:hover { background: var(--surface-2); color: var(--heading); }
         .mobile-toggle { display: none; }
 
         /* ========== HERO ========== */
         #hero {
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
+            padding-top: calc(var(--nav-height) + clamp(3rem, 7vw, 5rem));
+            padding-bottom: clamp(3rem, 5.5vw, 4.5rem);
             text-align: center;
-            padding-top: var(--nav-height);
-            position: relative;
-            overflow: hidden;
+            background: var(--surface);
+            border-bottom: 1px solid var(--border);
         }
-
-        .hero-bg { position: absolute; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
-
-        .hero-mesh {
-            position: absolute; inset: 0;
-            background:
-                radial-gradient(ellipse 80% 60% at 50% 0%, rgba(var(--purple-rgb), 0.12) 0%, transparent 70%),
-                radial-gradient(ellipse 60% 50% at 80% 50%, rgba(var(--primary-rgb), 0.08) 0%, transparent 70%),
-                radial-gradient(ellipse 50% 60% at 20% 80%, rgba(var(--secondary-rgb), 0.08) 0%, transparent 70%);
-        }
-        body.dark-theme .hero-mesh {
-            background:
-                radial-gradient(ellipse 80% 60% at 50% 0%, rgba(var(--purple-rgb), 0.2) 0%, transparent 70%),
-                radial-gradient(ellipse 60% 50% at 80% 50%, rgba(var(--primary-rgb), 0.12) 0%, transparent 70%),
-                radial-gradient(ellipse 50% 60% at 20% 80%, rgba(var(--secondary-rgb), 0.1) 0%, transparent 70%);
-        }
-
-        .hero-grid-pattern {
-            position: absolute; inset: 0;
-            background-image:
-                linear-gradient(rgba(var(--primary-rgb), 0.03) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(var(--primary-rgb), 0.03) 1px, transparent 1px);
-            background-size: 60px 60px;
-            mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
-            -webkit-mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
-        }
-        body.dark-theme .hero-grid-pattern {
-            background-image:
-                linear-gradient(rgba(255,255,255, 0.03) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(255,255,255, 0.03) 1px, transparent 1px);
-        }
-
-        .orb {
-            position: absolute; border-radius: 50%; filter: blur(80px);
-            animation: orbFloat 20s infinite ease-in-out;
-            will-change: transform;
-            transform: translateZ(0);
-        }
-        .orb-1 { top: 10%; left: 15%; width: 350px; height: 350px; background: rgba(var(--purple-rgb), 0.15); }
-        .orb-2 { bottom: 15%; right: 10%; width: 300px; height: 300px; background: rgba(var(--primary-rgb), 0.12); animation-delay: -7s; }
-        .orb-3 { top: 50%; left: 60%; width: 250px; height: 250px; background: rgba(var(--secondary-rgb), 0.1); animation-delay: -14s; }
-
-        @keyframes orbFloat {
-            0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
-            25% { transform: translate3d(30px, -20px, 0) scale(1.05); }
-            50% { transform: translate3d(-20px, 15px, 0) scale(0.95); }
-            75% { transform: translate3d(15px, 25px, 0) scale(1.03); }
-        }
-
-        .hero-content { max-width: 760px; position: relative; z-index: 1; }
-
+        .hero-content { max-width: 680px; margin: 0 auto; }
         .hero-logo-lg {
-            width: 80px; height: 80px;
-            margin-bottom: 2rem;
-            border-radius: 22px;
-            box-shadow: 0 8px 30px rgba(var(--primary-rgb), 0.2), 0 0 0 1px rgba(var(--primary-rgb), 0.08);
-            animation: logoFloat 6s ease-in-out infinite;
-            will-change: transform;
+            width: 64px;
+            height: 64px;
+            margin-bottom: 1.4rem;
+            border-radius: 14px;
+            border: 1px solid var(--border);
             object-fit: contain;
         }
-        @keyframes logoFloat {
-            0%, 100% { transform: translate3d(0, 0, 0); }
-            50% { transform: translate3d(0, -8px, 0); }
+        .hero-title {
+            font-size: clamp(2rem, 4.4vw, 3rem);
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            line-height: 1.12;
+            margin-bottom: 0.85rem;
         }
-
-        .hero-cta-area {
-            width: 100%;
-            max-width: 680px;
-            margin: 0 auto;
+        .hero-subtitle {
+            font-size: clamp(0.98rem, 1.7vw, 1.1rem);
+            color: var(--text-muted);
+            max-width: 540px;
+            margin: 0 auto 2rem;
         }
-
-        .hero-cta-grid {
+        .hero-primary-actions {
             display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 0.85rem;
-            width: 100%;
+            grid-template-columns: 1fr;
+            gap: 0.65rem;
+            max-width: 440px;
+            margin: 0 auto 1.4rem;
         }
-
-        .hero-cta-grid .hero-btn-main {
-            grid-column: 1 / -1;
-            padding: 1rem 1.5rem;
-            font-size: 1.05rem;
-            font-weight: 700;
+        .hero-primary-actions .btn {
+            width: 100%;
+            padding: 0.9rem 1.4rem;
+            font-size: 0.96rem;
             white-space: normal;
             text-align: center;
-            line-height: 1.3;
         }
-
-        .hero-cta-grid .btn:not(.hero-btn-main) {
-            width: 100%;
-            padding: 0.85rem 0.75rem;
-            font-size: 0.9rem;
-            font-weight: 600;
+        .hero-secondary-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.4rem 1.25rem;
+            margin-bottom: 2rem;
         }
+        .hero-secondary-links a {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.87rem;
+            font-weight: 500;
+            color: var(--text-muted);
+            padding: 0.25rem 0.1rem;
+            border-bottom: 1px solid transparent;
+        }
+        .hero-secondary-links a:hover { color: var(--heading); border-bottom-color: var(--border-strong); }
 
         .hero-trust {
             display: flex;
             justify-content: center;
-            gap: 1.5rem;
-            margin-top: 2rem;
+            gap: 0.75rem 1.5rem;
             flex-wrap: wrap;
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--border);
         }
         .trust-item {
-            display: flex;
+            display: inline-flex;
             align-items: center;
             gap: 6px;
-            font-size: 0.8rem;
+            font-size: 0.82rem;
             color: var(--text-muted);
             font-weight: 500;
         }
-        .trust-item i { font-size: 0.75rem; color: var(--secondary); }
 
         /* ========== SECTION HEADERS ========== */
         .section-header {
             text-align: center;
-            max-width: 600px;
-            margin: 0 auto 3rem;
+            max-width: 580px;
+            margin: 0 auto 2.5rem;
         }
-        .section-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            padding: 5px 14px;
-            border-radius: 50px;
-            font-size: 0.78rem;
-            font-weight: 700;
+        .section-eyebrow {
+            display: block;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.72rem;
+            font-weight: 500;
             text-transform: uppercase;
-            letter-spacing: 0.8px;
-            margin-bottom: 1rem;
+            letter-spacing: 0.09em;
+            color: var(--text-muted);
+            margin-bottom: 0.5rem;
         }
-        .section-badge.purple { background: var(--accent-purple-light); color: var(--accent-purple); }
-        .section-badge.green { background: rgba(var(--secondary-rgb), 0.1); color: var(--secondary); }
-        .section-badge.neutral { background: var(--surface-2); color: var(--text-muted); border: 1px solid var(--border); }
+        .section-header h2 { margin-bottom: 0.5rem; }
+        .section-header p { font-size: 0.96rem; margin: 0; }
 
-        .section-header h2 { margin-bottom: 0.65rem; }
-        .section-header p { font-size: 1.05rem; margin: 0; }
-
-        /* ========== PRODUCT CARDS ========== */
+        /* ========== PRODUCTS ========== */
         .split-grid {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
-            gap: 1.5rem;
+            gap: 1.25rem;
             align-items: stretch;
         }
-
         .split-card {
             background: var(--surface);
             border: 1px solid var(--border);
-            border-radius: var(--radius-lg);
-            padding: 1.6rem;
-            position: relative;
-            transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease);
+            border-radius: var(--radius-md);
+            padding: 1.5rem;
             display: flex;
             flex-direction: column;
-            overflow: hidden;
-            will-change: transform;
+            transition: border-color 0.15s var(--ease), box-shadow 0.15s var(--ease);
         }
-        .split-card::before {
-            content: '';
-            position: absolute;
-            top: 0; left: 0; right: 0; height: 3.5px;
-            border-radius: var(--radius-lg) var(--radius-lg) 0 0;
-        }
-        .split-card:hover {
-            transform: translate3d(0, -5px, 0);
-            box-shadow: 0 16px 45px rgba(var(--shadow-color), 0.18);
-        }
-        .split-card.doctor::before { background: linear-gradient(90deg, var(--accent-purple), #a78bfa); }
-        .split-card.doctor:hover { box-shadow: 0 16px 45px var(--glow-purple); }
-        .split-card.hospital::before { background: linear-gradient(90deg, var(--accent-orange), #f97316); }
-        .split-card.hospital:hover { box-shadow: 0 16px 45px var(--glow-orange); }
-        .split-card.cms::before { background: var(--border); }
-        .split-card.cms:hover { transform: translate3d(0, -3px, 0); box-shadow: 0 10px 28px rgba(var(--shadow-color), 0.14); }
+        .split-card:hover { border-color: var(--border-strong); box-shadow: var(--shadow-md); }
+        .split-card.featured { border-top: 2px solid var(--accent); }
 
-        .split-card::after {
-            content: '';
-            position: absolute; inset: 0;
-            border-radius: var(--radius-lg);
-            opacity: 0; transition: opacity 0.3s; pointer-events: none;
-        }
-        .split-card.doctor::after { background: radial-gradient(circle at 50% 0%, var(--glow-purple), transparent 70%); }
-        .split-card.hospital::after { background: radial-gradient(circle at 50% 0%, var(--glow-orange), transparent 70%); }
-        .split-card.cms::after { display: none; }
-        .split-card:hover::after { opacity: 1; }
-
-        .card-header-row {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 1rem;
-            position: relative;
-            z-index: 1;
-        }
-
+        .card-meta { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.9rem; }
         .card-icon {
-            width: 44px;
-            height: 44px;
-            border-radius: 12px;
+            width: 36px;
+            height: 36px;
+            border-radius: var(--radius-sm);
+            background: var(--surface-2);
+            color: var(--heading);
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 1.25rem;
+            font-size: 0.95rem;
         }
-        .split-card.doctor .card-icon { background: var(--accent-purple-light); color: var(--accent-purple); }
-        .split-card.hospital .card-icon { background: var(--accent-orange-light); color: var(--accent-orange); }
-        .split-card.cms .card-icon { background: var(--surface-2); color: var(--text-muted); }
-
         .badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 5px;
-            padding: 3px 10px;
-            border-radius: 50px;
-            font-size: 0.72rem;
-            font-weight: 700;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.68rem;
+            font-weight: 500;
             text-transform: uppercase;
-            letter-spacing: 0.5px;
+            letter-spacing: 0.05em;
+            color: var(--text-muted);
+            background: var(--surface-2);
+            padding: 3px 8px;
+            border-radius: 5px;
         }
-        .badge-doc { background: var(--accent-purple-light); color: var(--accent-purple); }
-        .badge-hosp { background: var(--accent-orange-light); color: var(--accent-orange); }
-        .badge-cms { background: var(--surface-2); color: var(--text-muted); border: 1px solid var(--border); }
+        .split-card.featured .badge { background: var(--accent); color: var(--accent-fg); }
+        .split-card h3 { margin-bottom: 0.35rem; }
+        .split-card .sub-head { font-size: 0.9rem; margin-bottom: 1.25rem; min-height: 2.8rem; }
 
-        .split-card h3 { 
-            font-size: 1.35rem; 
-            margin-bottom: 0.35rem; 
-            position: relative; 
-            z-index: 1; 
-        }
-        .split-card.doctor h3 { color: var(--accent-purple); }
-        .split-card.hospital h3 { color: var(--accent-orange); }
-        .split-card.cms h3 { color: var(--heading); }
-
-        .split-card .sub-head { 
-            color: var(--text-muted); 
-            font-size: 0.9rem; 
-            margin-bottom: 1.25rem; 
-            line-height: 1.45;
-            min-height: 2.6rem;
-            position: relative; 
-            z-index: 1; 
-        }
-
-        .feature-list {
-            list-style: none;
-            margin-bottom: 1.5rem;
-            flex-grow: 1;
-            text-align: left;
-            position: relative;
-            z-index: 1;
-        }
+        .feature-list { list-style: none; margin-bottom: 1.5rem; flex-grow: 1; }
         .feature-list li {
             display: flex;
             align-items: baseline;
-            gap: 9px;
-            margin-bottom: 0.65rem;
+            gap: 8px;
+            margin-bottom: 0.55rem;
             font-size: 0.88rem;
             color: var(--text-muted);
             line-height: 1.45;
         }
-        .feature-list li strong { 
-            color: var(--heading); 
-            font-weight: 600;
-            display: inline;
-        }
-        .feature-list li .check-icon {
-            width: 18px;
-            height: 18px;
-            min-width: 18px;
-            border-radius: 6px;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 0.65rem;
-            transform: translateY(2px);
-        }
-        .split-card.doctor .check-icon { background: var(--accent-purple-light); color: var(--accent-purple); }
-        .split-card.hospital .check-icon { background: var(--accent-orange-light); color: var(--accent-orange); }
-        .split-card.cms .check-icon { background: var(--surface-2); color: var(--text-muted); }
+        .feature-list li strong { color: var(--heading); font-weight: 600; }
+        .feature-list li i { font-size: 0.72rem; color: var(--text-muted); flex-shrink: 0; }
+        .split-card .btn { width: 100%; margin-top: auto; }
 
-        .card-btn {
-            width: 100%;
-            padding: 0.8rem 1rem;
-            border-radius: 12px;
-            font-weight: 600;
-            font-size: 0.92rem;
-            text-align: center;
-            margin-top: auto;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 8px;
-            transition: transform 0.25s var(--ease), box-shadow 0.25s var(--ease), border-color 0.25s var(--ease), color 0.25s var(--ease);
-            position: relative;
-            z-index: 1;
-        }
-        .btn-purple { background: linear-gradient(135deg, var(--accent-purple), #9333ea); color: white; box-shadow: 0 4px 14px var(--glow-purple); }
-        .btn-purple:hover { transform: translate3d(0, -2px, 0); box-shadow: 0 6px 20px var(--glow-purple); color: white; }
-        .btn-orange { background: linear-gradient(135deg, var(--accent-orange), #dc2626); color: white; box-shadow: 0 4px 14px var(--glow-orange); }
-        .btn-orange:hover { transform: translate3d(0, -2px, 0); box-shadow: 0 6px 20px var(--glow-orange); color: white; }
-        .btn-subtle { background: var(--surface); color: var(--text-main); border: 1.5px solid var(--border); }
-        body.dark-theme .btn-subtle { background: rgba(255,255,255,0.04); border-color: rgba(255,255,255,0.1); }
-        .btn-subtle:hover { transform: translate3d(0, -2px, 0); border-color: var(--primary); color: var(--primary); }
-
-        .bg-surface { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
-
-        /* ========== TABS ========== */
+        /* ========== TABS (HOW IT WORKS) ========== */
         .tab-nav {
-            display: flex; justify-content: center; margin-bottom: 2.5rem;
-            background: var(--surface-2); padding: 5px; border-radius: 16px;
-            width: fit-content; margin-left: auto; margin-right: auto; border: 1px solid var(--border);
+            display: flex;
+            justify-content: center;
+            margin: 0 auto 2rem;
+            background: var(--surface-2);
+            padding: 4px;
+            border-radius: var(--radius-sm);
+            width: fit-content;
+            border: 1px solid var(--border);
         }
         .tab-btn {
-            background: transparent; color: var(--text-muted); border: none;
-            padding: 0.65rem 1.5rem; border-radius: 12px;
-            font-weight: 600; font-size: 0.92rem; cursor: pointer;
-            transition: background-color 0.2s var(--ease), color 0.2s var(--ease), box-shadow 0.2s var(--ease); font-family: inherit;
+            background: transparent;
+            color: var(--text-muted);
+            border: none;
+            padding: 0.55rem 1.2rem;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 0.88rem;
+            cursor: pointer;
+            font-family: inherit;
+            transition: background-color 0.15s var(--ease), color 0.15s var(--ease);
         }
-        .tab-btn.active {
-            background: var(--surface); color: var(--heading);
-            box-shadow: 0 2px 8px rgba(var(--shadow-color), 0.15);
-        }
+        .tab-btn.active { background: var(--surface); color: var(--heading); box-shadow: var(--shadow-sm); }
         .tab-btn:hover:not(.active) { color: var(--heading); }
-
         .tab-panel { display: none; }
         .tab-panel.active { display: block; }
 
-        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
-
+        .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
         .card {
-            background: var(--surface); border: 1px solid var(--border);
-            border-radius: var(--radius-lg); padding: 1.75rem;
-            transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease), border-color 0.3s var(--ease); display: flex; flex-direction: column;
-            position: relative; overflow: hidden;
-            will-change: transform;
+            background: var(--bg);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            padding: 1.5rem;
         }
-        .card:hover {
-            transform: translate3d(0, -4px, 0);
-            box-shadow: 0 12px 40px rgba(var(--shadow-color), 0.15);
-            border-color: rgba(var(--primary-rgb), 0.15);
+        .card h4 { font-size: 1.02rem; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 10px; }
+        .step-num {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 24px;
+            height: 24px;
+            border-radius: 6px;
+            background: var(--surface-2);
+            border: 1px solid var(--border);
+            color: var(--heading);
+            font-size: 0.78rem;
+            font-weight: 600;
+            font-family: 'JetBrains Mono', monospace;
+            flex-shrink: 0;
         }
-        .card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; }
-
-        .card h4 { font-size: 1.15rem; margin-bottom: 0.6rem; display: flex; align-items: center; gap: 8px; }
-        .card h4 .step-num {
-            display: inline-flex; align-items: center; justify-content: center;
-            width: 28px; height: 28px; border-radius: 8px;
-            font-size: 0.8rem; font-weight: 800; font-family: 'JetBrains Mono', monospace;
-        }
-        .card p { font-size: 0.95rem; flex-grow: 1; margin-bottom: 0; }
-
-        .card.purple-top::before { background: linear-gradient(90deg, var(--accent-purple), #a78bfa); }
-        .card.purple-top .step-num { background: var(--accent-purple-light); color: var(--accent-purple); }
-        .card.orange-top::before { background: linear-gradient(90deg, var(--accent-orange), #f97316); }
-        .card.orange-top .step-num { background: var(--accent-orange-light); color: var(--accent-orange); }
-        .card.muted-top::before { background: var(--border); }
-        .card.muted-top .step-num { background: var(--surface-2); color: var(--text-muted); }
+        .card p { font-size: 0.92rem; margin: 0; }
 
         /* ========== PRICING ========== */
         .pricing-grid {
-            display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
-            gap: 2rem; max-width: 780px; margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+            max-width: 760px;
+            margin: 0 auto;
         }
         .price-card {
-            background: var(--surface); border: 1px solid var(--border);
-            border-radius: var(--radius-xl); padding: 2.5rem;
-            text-align: center; display: flex; flex-direction: column;
-            transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease); position: relative; overflow: hidden;
-            will-change: transform;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            padding: 2rem;
+            text-align: left;
+            display: flex;
+            flex-direction: column;
         }
-        .price-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; }
-        .price-card:hover { transform: translate3d(0, -6px, 0); box-shadow: 0 20px 50px rgba(var(--shadow-color), 0.18); }
-
-        .price-card.purple::before { background: linear-gradient(90deg, var(--accent-purple), #a78bfa); }
-        .price-card.purple:hover { box-shadow: 0 20px 50px var(--glow-purple); }
-        .price-card.orange::before { background: linear-gradient(90deg, var(--accent-orange), #f97316); }
-        .price-card.orange:hover { box-shadow: 0 20px 50px var(--glow-orange); }
-
-        .price-card .price-icon {
-            width: 60px; height: 60px; border-radius: 18px;
-            display: flex; align-items: center; justify-content: center;
-            font-size: 1.6rem; margin: 0 auto 1.25rem;
-        }
-        .price-card.purple .price-icon { background: var(--accent-purple-light); color: var(--accent-purple); }
-        .price-card.orange .price-icon { background: var(--accent-orange-light); color: var(--accent-orange); }
-
-        .price-card h3 { font-size: 1.3rem; margin-bottom: 0.4rem; }
-        .price-card.purple h3 { color: var(--accent-purple); }
-        .price-card.orange h3 { color: var(--accent-orange); }
-        .price-card .price-desc { font-size: 0.92rem; margin-bottom: 1.75rem; }
-
-        .price-block { margin-bottom: 0.5rem; }
+        .price-card.featured { border-top: 2px solid var(--accent); }
+        .price-card h3 { font-size: 1.15rem; margin-bottom: 0.25rem; }
+        .price-desc { font-size: 0.9rem; margin-bottom: 1.5rem; }
+        .price-row { display: flex; align-items: baseline; gap: 6px; margin-bottom: 0.35rem; }
         .price-amount {
-            font-size: 2.8rem; font-weight: 900; color: var(--heading);
-            font-family: 'JetBrains Mono', monospace; letter-spacing: -0.03em; line-height: 1;
+            font-size: 2.25rem;
+            font-weight: 600;
+            color: var(--heading);
+            font-family: 'JetBrains Mono', monospace;
+            letter-spacing: -0.03em;
+            line-height: 1;
         }
-        .price-period { font-size: 0.9rem; color: var(--text-muted); font-weight: 500; }
-        .price-or { font-size: 0.85rem; color: var(--text-muted); margin: 0.5rem 0; font-weight: 500; }
-        .price-alt .price-amount { font-size: 2rem; }
+        .price-period { font-size: 0.88rem; color: var(--text-muted); }
+        .price-alt { font-size: 0.88rem; color: var(--text-muted); display: flex; align-items: center; flex-wrap: wrap; gap: 6px; }
+        .price-alt strong { color: var(--heading); font-family: 'JetBrains Mono', monospace; font-weight: 600; }
         .save-badge {
-            display: inline-block; font-size: 0.72rem; padding: 3px 10px;
-            border-radius: 50px; font-weight: 700; margin-left: 4px; vertical-align: middle;
+            font-size: 0.7rem;
+            padding: 2px 7px;
+            border-radius: 4px;
+            font-weight: 600;
+            background: var(--surface-2);
+            color: var(--heading);
+            border: 1px solid var(--border);
         }
-        .save-badge.purple { background: var(--accent-purple-light); color: var(--accent-purple); }
-        .save-badge.orange { background: var(--accent-orange-light); color: var(--accent-orange); }
-        .price-divider { height: 1px; background: var(--border); margin: 1.75rem 0; }
-        .price-features { list-style: none; text-align: left; margin-bottom: 2rem; flex-grow: 1; }
+        .price-divider { height: 1px; background: var(--border); margin: 1.5rem 0; }
+        .price-features { list-style: none; margin-bottom: 1.75rem; flex-grow: 1; }
         .price-features li {
-            display: flex; align-items: center; gap: 10px;
-            font-size: 0.92rem; color: var(--text-muted); margin-bottom: 0.7rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-bottom: 0.6rem;
         }
-        .price-features li i { font-size: 0.8rem; }
-        .price-card.purple .price-features i { color: var(--accent-purple); }
-        .price-card.orange .price-features i { color: var(--accent-orange); }
-        .price-card .btn { width: 100%; padding: 0.9rem; font-size: 1rem; }
+        .price-features li i { font-size: 0.75rem; color: var(--heading); }
+        .price-card .btn { width: 100%; }
+
+        /* ========== SPECIALTIES (CLINICAL DISEASES) ========== */
+        .spec-layout {
+            display: grid;
+            grid-template-columns: 0.78fr 1.22fr;
+            gap: 3rem;
+            align-items: start;
+        }
+        .spec-index { border-top: 1px solid var(--border); }
+        .spec-btn {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0.9rem 0.7rem;
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid var(--border);
+            color: var(--text-muted);
+            font-size: 0.94rem;
+            font-weight: 500;
+            cursor: pointer;
+            text-align: left;
+            font-family: inherit;
+            transition: color 0.15s var(--ease), background-color 0.15s var(--ease);
+        }
+        .spec-btn:hover { color: var(--heading); background: var(--bg); }
+        .spec-btn[aria-selected="true"] {
+            color: var(--heading);
+            font-weight: 600;
+            border-bottom-color: var(--accent);
+            background: var(--bg);
+        }
+        .spec-panel-title { font-size: clamp(1.45rem, 2.4vw, 1.9rem); margin: 0.35rem 0 0.75rem; }
+        .spec-panel-desc { font-size: 0.95rem; max-width: 56ch; margin-bottom: 1.5rem; }
+        .focus-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.15rem 1.75rem;
+            padding: 1.25rem 0 1.4rem;
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            margin-bottom: 1.25rem;
+        }
+        .focus-item strong { display: block; font-size: 0.9rem; font-weight: 600; color: var(--heading); margin-bottom: 0.2rem; }
+        .focus-item span { display: block; font-size: 0.85rem; color: var(--text-muted); line-height: 1.48; }
+        .spec-panel-foot {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            font-size: 0.84rem;
+            color: var(--text-muted);
+        }
+
+        /* ========== LOCATIONS (5 HOSPITAL BRANCHES) ========== */
+        .loc-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-bottom: 1rem;
+        }
+        .loc-status { font-size: 0.88rem; color: var(--text-muted); }
+        .loc-status strong { color: var(--heading); }
+
+        .branch-list { border-top: 1px solid var(--border); }
+        .branch-row {
+            display: grid;
+            grid-template-columns: 1fr 1.25fr auto;
+            gap: 1.25rem;
+            align-items: center;
+            padding: 1.15rem 0;
+            border-bottom: 1px solid var(--border);
+        }
+        .branch-row.nearest { border-bottom-color: var(--accent); }
+        .br-name-wrap { display: flex; align-items: center; flex-wrap: wrap; gap: 0.5rem; }
+        .br-name { font-size: 1rem; font-weight: 600; }
+        .br-state { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; color: var(--text-muted); }
+        .br-closest {
+            display: none;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.62rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            background: var(--accent);
+            color: var(--accent-fg);
+            padding: 2px 7px;
+            border-radius: 4px;
+        }
+        .branch-row.nearest .br-closest { display: inline-block; }
+        .br-dist { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; color: var(--text-muted); margin-top: 2px; }
+        .br-dist:empty { display: none; }
+        .br-addr { font-size: 0.89rem; color: var(--text-muted); margin: 0; }
+        .br-actions { display: flex; align-items: center; gap: 0.5rem; justify-content: flex-end; white-space: nowrap; }
+
+        .loc-foot {
+            margin-top: 1.25rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            font-size: 0.87rem;
+            color: var(--text-muted);
+        }
+        .loc-foot strong { color: var(--heading); }
 
         /* ========== DOWNLOAD ========== */
         .download-grid {
-            display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;
-            max-width: 800px; margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.25rem;
+            max-width: 720px;
+            margin: 0 auto;
         }
         .download-card {
-            background: var(--surface); border: 1px solid var(--border);
-            border-radius: var(--radius-xl); padding: 2.5rem;
-            text-align: center; display: flex; flex-direction: column; align-items: center;
-            transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease);
-            will-change: transform;
+            background: var(--bg);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            padding: 1.75rem;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
         }
-        .download-card:hover { transform: translate3d(0, -4px, 0); box-shadow: 0 12px 40px rgba(var(--shadow-color), 0.15); }
-
         .download-icon {
-            width: 72px; height: 72px; border-radius: 20px;
-            display: flex; align-items: center; justify-content: center;
-            font-size: 2rem; margin-bottom: 1.25rem;
+            width: 48px;
+            height: 48px;
+            border-radius: 10px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            color: var(--heading);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.35rem;
+            margin-bottom: 1rem;
         }
-        .download-icon.android { background: linear-gradient(135deg, #e8f5e9, #c8e6c9); color: #2e7d32; }
-        body.dark-theme .download-icon.android { background: rgba(46, 125, 50, 0.15); }
-        .download-icon.apple { background: var(--surface-2); color: var(--text-main); }
-        .download-card h3 { margin-bottom: 0.5rem; }
-        .download-card p { font-size: 0.92rem; margin-bottom: 1.25rem; }
+        .download-card h3 { margin-bottom: 0.35rem; }
+        .download-card p { font-size: 0.9rem; margin-bottom: 1.25rem; }
+        .download-card .btn { width: 100%; }
 
         /* ========== FRANCHISE ========== */
-        #business { position: relative; overflow: hidden; }
-        .business-bg {
-            position: absolute; inset: 0;
-            background: radial-gradient(ellipse at center, rgba(var(--primary-rgb), 0.04) 0%, transparent 70%);
-            pointer-events: none;
+        .business-content { text-align: center; max-width: 680px; margin: 0 auto; }
+        .business-content h2 { margin-bottom: 0.65rem; }
+        .business-content > p { font-size: 0.96rem; max-width: 520px; margin: 0 auto 1.75rem; }
+        .business-meta {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.65rem 1.5rem;
+            margin-top: 1.75rem;
+            font-size: 0.86rem;
+            color: var(--text-muted);
         }
-        body.dark-theme .business-bg { background: radial-gradient(ellipse at center, rgba(var(--primary-rgb), 0.08) 0%, transparent 70%); }
-        .business-content { position: relative; z-index: 1; text-align: center; }
-        .business-content h2 { margin-bottom: 0.75rem; }
-        .business-content > p { font-size: 1.05rem; max-width: 560px; margin: 0 auto 2.25rem; }
-        .business-features {
-            display: flex; flex-wrap: wrap; justify-content: center; gap: 0.8rem; margin-top: 2rem;
-        }
-        .biz-chip {
-            display: inline-flex; align-items: center; gap: 8px;
-            padding: 10px 18px; border-radius: 50px;
-            background: var(--surface); border: 1px solid var(--border);
-            font-size: 0.88rem; font-weight: 500; color: var(--text-muted);
-            transition: transform 0.25s var(--ease), border-color 0.25s var(--ease), color 0.25s var(--ease);
-            will-change: transform;
-        }
-        .biz-chip:hover { border-color: var(--primary); color: var(--primary); transform: translate3d(0, -2px, 0); }
-        .biz-chip i { color: var(--secondary); }
+        .business-meta span { display: inline-flex; align-items: center; gap: 6px; }
 
         /* ========== FOOTER ========== */
-        footer { background: #0f172a; color: #94a3b8; padding: 5rem 0 2rem; }
-        body.dark-theme footer { background: #050810; }
-        .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 3rem; }
-        .footer-brand h3 { color: white; font-size: 1.35rem; margin-bottom: 1rem; display: flex; align-items: center; gap: 8px; }
-        .footer-brand p { color: #64748b; font-style: italic; font-size: 0.95rem; line-height: 1.7; }
-        .footer-col h4 {
-            color: #e2e8f0; font-size: 0.9rem; text-transform: uppercase;
-            letter-spacing: 1px; margin-bottom: 1.25rem; font-weight: 700;
+        footer {
+            background: #14171c;
+            color: #98a0ac;
+            padding: 4rem 0 2rem;
+            border-top: 1px solid #232830;
         }
+        body.dark-theme footer { background: #0b0d10; border-top-color: #1c2026; }
+        .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 2.5rem; }
+        .footer-brand h3 { color: #f3f5f7; font-size: 1.05rem; margin-bottom: 0.75rem; display: flex; align-items: center; gap: 8px; }
+        .footer-brand p { color: #8c94a1; font-size: 0.9rem; max-width: 340px; }
+        .footer-contact { margin-top: 1rem; font-size: 0.86rem; color: #98a0ac; display: grid; gap: 0.35rem; }
+        .footer-contact a { color: #d7dce3; }
+        .footer-contact a:hover { color: #ffffff; }
+        .footer-col h4 { color: #d7dce3; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 1rem; font-weight: 600; }
         .footer-links { list-style: none; }
-        .footer-links li { margin-bottom: 0.75rem; }
-        .footer-links a {
-            color: #64748b; font-size: 0.92rem; transition: transform 0.25s, color 0.25s;
-            display: inline-flex; align-items: center; gap: 6px;
-        }
-        .footer-links a:hover { color: white; transform: translate3d(4px, 0, 0); }
-        .footer-links .link-dot { width: 6px; height: 6px; border-radius: 50%; display: inline-block; }
-        .footer-links .link-dot.purple { background: var(--accent-purple); }
-        .footer-links .link-dot.orange { background: var(--accent-orange); }
-        .footer-links .link-dot.green { background: var(--secondary); }
+        .footer-links li { margin-bottom: 0.6rem; }
+        .footer-links a { color: #8c94a1; font-size: 0.9rem; transition: color 0.15s var(--ease); }
+        .footer-links a:hover { color: #f3f5f7; }
         .footer-bottom {
-            text-align: center; padding-top: 2.5rem; margin-top: 3rem;
-            border-top: 1px solid #1e293b; font-size: 0.85rem; color: #475569;
+            text-align: center;
+            padding-top: 2rem;
+            margin-top: 2.5rem;
+            border-top: 1px solid #232830;
+            font-size: 0.82rem;
+            color: #707885;
         }
 
         /* ========== MOBILE NAV ========== */
         .mobile-overlay {
-            position: fixed; inset: 0; background: rgba(0,0,0,0.5);
-            backdrop-filter: blur(4px); z-index: 1000;
-            opacity: 0; pointer-events: none; transition: opacity 0.3s var(--ease);
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.45);
+            z-index: 1000;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.2s var(--ease);
         }
         .mobile-overlay.open { opacity: 1; pointer-events: auto; }
-
         .mobile-nav {
-            position: fixed; top: 0; right: -320px; width: 300px;
-            height: 100vh; height: 100dvh;
-            background: var(--surface); z-index: 1001; padding: 1.75rem;
-            transition: transform 0.35s var(--ease); border-left: 1px solid var(--border);
-            overflow-y: auto; display: flex; flex-direction: column;
-            will-change: transform;
+            position: fixed;
+            top: 0;
+            right: -300px;
+            width: 280px;
+            height: 100vh;
+            height: 100dvh;
+            background: var(--surface);
+            z-index: 1001;
+            padding: 1.25rem;
+            border-left: 1px solid var(--border);
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.22s var(--ease);
         }
-        .mobile-nav.open { transform: translate3d(-320px, 0, 0); }
+        .mobile-nav.open { transform: translateX(-300px); }
         .mobile-nav-header {
-            display: flex; justify-content: space-between; align-items: center;
-            margin-bottom: 2rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.25rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid var(--border);
         }
         .mobile-nav-links { list-style: none; flex-grow: 1; }
-        .mobile-nav-links li { margin-bottom: 0.25rem; }
+        .mobile-nav-links li { margin-bottom: 0.2rem; }
         .mobile-nav-links a {
-            display: flex; align-items: center; gap: 12px;
-            padding: 0.85rem 1rem; border-radius: 12px;
-            font-weight: 600; font-size: 0.95rem; color: var(--text-main);
-            transition: background-color 0.2s var(--ease);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 0.65rem 0.75rem;
+            border-radius: var(--radius-sm);
+            font-weight: 500;
+            font-size: 0.92rem;
+            color: var(--text-main);
         }
-        .mobile-nav-links a:hover { background: rgba(var(--primary-rgb), 0.08); }
-        .mobile-nav-links a i { width: 20px; min-width: 20px; text-align: center; font-size: 1rem; }
-        .mobile-nav-links .purple { color: var(--accent-purple); }
-        .mobile-nav-links .orange { color: var(--accent-orange); }
-        .mobile-nav-links .green { color: var(--secondary); }
-        .mobile-nav-links .divider { height: 1px; background: var(--border); margin: 0.75rem 0; }
-
-        .mobile-nav-footer { padding-top: 1.25rem; border-top: 1px solid var(--border); }
+        .mobile-nav-links a:hover { background: var(--surface-2); }
+        .mobile-nav-links a i { width: 18px; text-align: center; color: var(--text-muted); font-size: 0.9rem; }
+        .mobile-nav-links .divider { height: 1px; background: var(--border); margin: 0.6rem 0; }
+        .mobile-nav-footer { padding-top: 1rem; border-top: 1px solid var(--border); }
         .mobile-theme-toggle {
-            display: flex; align-items: center; gap: 10px;
-            padding: 0.85rem 1rem; border-radius: 12px;
-            font-weight: 600; font-size: 0.95rem; color: var(--text-muted);
-            cursor: pointer; background: none; border: none; width: 100%;
-            transition: background-color 0.2s, color 0.2s; font-family: inherit;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 0.65rem 0.75rem;
+            border-radius: var(--radius-sm);
+            font-weight: 500;
+            font-size: 0.92rem;
+            color: var(--text-muted);
+            cursor: pointer;
+            background: none;
+            border: none;
+            width: 100%;
+            font-family: inherit;
         }
-        .mobile-theme-toggle:hover { background: rgba(var(--primary-rgb), 0.08); color: var(--heading); }
+        .mobile-theme-toggle:hover { background: var(--surface-2); color: var(--heading); }
 
-        /* ========== SCROLL REVEAL ========== */
-        .reveal {
+        /* ========== CONSULTATION MODAL & TOAST ========== */
+        .overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(10, 12, 16, 0.58);
+            z-index: 1200;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem;
             opacity: 0;
-            transform: translate3d(0, 24px, 0);
-            transition: opacity 0.6s var(--ease), transform 0.6s var(--ease);
-            will-change: opacity, transform;
+            pointer-events: none;
+            transition: opacity 0.15s ease;
         }
-        .reveal.active {
-            opacity: 1;
-            transform: translate3d(0, 0, 0);
+        .overlay.open { opacity: 1; pointer-events: auto; }
+        .modal-card {
+            width: 100%;
+            max-width: 460px;
+            background: var(--surface);
+            border: 1px solid var(--border-strong);
+            border-radius: var(--radius-md);
+            padding: 1.65rem;
+            max-height: 92vh;
+            overflow-y: auto;
         }
-        .reveal.active:not(:hover) {
-            will-change: auto;
+        .modal-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; margin-bottom: 1rem; }
+        .modal-head h3 { font-size: 1.2rem; margin-bottom: 0.2rem; }
+        .modal-head p { font-size: 0.85rem; margin: 0; }
+        .seg-switch {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4px;
+            padding: 4px;
+            border-radius: var(--radius-sm);
+            background: var(--surface-2);
+            border: 1px solid var(--border);
+            margin-bottom: 1rem;
         }
-        .reveal-delay-1 { transition-delay: 0.08s; }
-        .reveal-delay-2 { transition-delay: 0.16s; }
-        .reveal-delay-3 { transition-delay: 0.24s; }
+        .seg-btn {
+            padding: 0.5rem 0.6rem;
+            border-radius: 6px;
+            border: none;
+            background: transparent;
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            cursor: pointer;
+            font-family: inherit;
+        }
+        .seg-btn.active { background: var(--accent); color: var(--accent-fg); }
+        .field { display: grid; gap: 0.3rem; margin-bottom: 0.85rem; }
+        .field label {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.66rem;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: var(--text-muted);
+        }
+        .field input, .field select, .field textarea {
+            width: 100%;
+            padding: 0.65rem 0.75rem;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--border-strong);
+            background: var(--bg);
+            color: var(--text-main);
+            font-size: 0.92rem;
+            font-family: inherit;
+            outline: none;
+        }
+        .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--accent); }
+        .field textarea { resize: vertical; min-height: 70px; }
+        .modal-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 0.65rem; margin-top: 1rem; }
+
+        .toast {
+            position: fixed;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--accent);
+            color: var(--accent-fg);
+            padding: 0.55rem 1.1rem;
+            border-radius: var(--radius-sm);
+            font-size: 0.84rem;
+            font-weight: 600;
+            opacity: 0;
+            pointer-events: none;
+            z-index: 1300;
+            transition: opacity 0.15s ease;
+        }
+        .toast.show { opacity: 1; }
 
         @media (prefers-reduced-motion: reduce) {
             html { scroll-behavior: auto; }
             *, *::before, *::after {
                 animation-duration: 0.01ms !important;
-                animation-iteration-count: 1 !important;
                 transition-duration: 0.01ms !important;
             }
-            .reveal { opacity: 1 !important; transform: none !important; }
         }
 
         /* ========== RESPONSIVE ========== */
-        @media (max-width: 1024px) {
+        @media (max-width: 960px) {
+            .split-grid, .grid { grid-template-columns: 1fr; max-width: 560px; margin: 0 auto; }
+            .split-card .sub-head { min-height: auto; }
+            .spec-layout { grid-template-columns: 1fr; gap: 2rem; }
+            .branch-row { grid-template-columns: 1fr; gap: 0.5rem; align-items: start; }
+            .br-actions { justify-content: flex-start; margin-top: 0.25rem; }
             .footer-grid { grid-template-columns: 1fr 1fr; }
-            .split-grid { grid-template-columns: 1fr; max-width: 600px; margin: 0 auto; gap: 1.25rem; }
         }
-
         @media (max-width: 768px) {
-            .container { padding: 0 var(--mobile-px); }
-            section { padding: clamp(3rem, 8vw, 5rem) 0; }
-
             .nav-links { display: none; }
             .header-actions .theme-toggle { display: none; }
             .mobile-toggle { display: flex; }
-
-            #hero {
-                min-height: 100vh;
-                min-height: 100dvh;
-                align-items: flex-end;
-                padding-bottom: env(safe-area-inset-bottom, 1.5rem);
-            }
-
-            .hero-content { max-width: 100%; padding-bottom: 2rem; }
-            .hero-logo-lg { width: 64px; height: 64px; border-radius: 18px; margin-bottom: 1.5rem; }
-
-            .hero-cta-grid { grid-template-columns: repeat(2, 1fr); gap: 0.5rem; width: 100%; }
-            .hero-cta-grid .hero-btn-main { grid-column: 1 / -1; font-size: 0.9rem; padding: 0.85rem 1rem; }
-            .hero-cta-grid .btn:not(.hero-btn-main) { font-size: 0.78rem; padding: 0.75rem 0.3rem; gap: 0.35rem; }
-
-            .hero-trust { gap: 0.8rem; margin-top: 1rem; }
-            .trust-item { font-size: 0.72rem; gap: 4px; }
-            .trust-item i { font-size: 0.65rem; }
-
-            .split-card { padding: 1.35rem 1.15rem; border-radius: var(--radius-md); }
-            .split-card .sub-head { min-height: auto; margin-bottom: 1rem; font-size: 0.85rem; }
-            .split-card h3 { font-size: 1.25rem; }
-            .feature-list li { gap: 8px; margin-bottom: 0.55rem; font-size: 0.84rem; }
-            .card-btn { padding: 0.75rem; border-radius: 10px; font-size: 0.9rem; }
-
-            .tab-nav { width: 100%; border-radius: 12px; }
-            .tab-btn { flex: 1; font-size: 0.8rem; padding: 0.55rem 0.6rem; text-align: center; }
-
-            .grid { grid-template-columns: 1fr; gap: 1rem; }
-            .card { padding: 1.5rem 1rem; border-radius: var(--radius-md); }
-
-            .pricing-grid { grid-template-columns: 1fr; max-width: 100%; gap: 1rem; }
-            .price-card { padding: 1.75rem 1.25rem; border-radius: var(--radius-lg); }
-            .price-amount { font-size: 2.4rem; }
-            .price-alt .price-amount { font-size: 1.7rem; }
-
-            .download-grid { grid-template-columns: 1fr; max-width: 100%; gap: 1rem; }
-            .download-card { padding: 2rem 1.25rem; border-radius: var(--radius-lg); }
-
-            .business-features { gap: 0.4rem; }
-            .biz-chip { font-size: 0.8rem; padding: 7px 12px; }
-            .btn-franchise { padding: 0.85rem 1.8rem; font-size: 0.95rem; }
-
+            .pricing-grid, .download-grid { grid-template-columns: 1fr; max-width: 560px; }
+            .tab-nav { width: 100%; }
+            .tab-btn { flex: 1; padding: 0.5rem 0.5rem; font-size: 0.82rem; }
             .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
-            .section-header { margin-bottom: 2.5rem; }
-            .section-header p { font-size: 0.95rem; }
         }
-
-        @media (max-width: 380px) {
-            --mobile-px: 0.45rem;
-            .container { padding: 0 0.45rem; }
-            .hero-logo-lg { width: 56px; height: 56px; border-radius: 16px; margin-bottom: 1.25rem; }
-            .hero-cta-grid .hero-btn-main { font-size: 0.82rem; padding: 0.8rem 0.65rem; }
-            .hero-cta-grid .btn:not(.hero-btn-main) { font-size: 0.7rem; padding: 0.7rem 0.15rem; gap: 0.25rem; }
-            .split-card { padding: 1.15rem 0.85rem; }
-            .price-card { padding: 1.5rem 1rem; }
-            .card { padding: 1.25rem 0.8rem; }
-            .download-card { padding: 1.5rem 1rem; }
+        @media (max-width: 520px) {
+            .focus-grid, .modal-actions { grid-template-columns: 1fr; }
+            .container { padding: 0 1rem; }
+            .split-card, .price-card, .card, .download-card, .modal-card { padding: 1.25rem; }
+            .field input, .field select, .field textarea { font-size: 1rem; }
         }
 
         ::-webkit-scrollbar { width: 8px; }
         ::-webkit-scrollbar-track { background: var(--bg); }
-        ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 8px; }
-        ::-webkit-scrollbar-thumb:hover { background: var(--text-muted); }
-        ::selection { background: rgba(var(--primary-rgb), 0.2); color: var(--heading); }
+        ::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 4px; }
+        ::selection { background: var(--tonal-bg); color: var(--heading); }
     </style>
 </head>
 <body>
@@ -941,13 +884,15 @@
     <header id="main-header">
         <div class="container header-inner">
             <a href="#hero" class="logo">
-                <img src="logo.png" alt="Newtons Ai & Hospitals Logo" width="36" height="36"> Newtons <span class="brand-suffix">Ai & Hospitals</span>
+                <img src="logo.png" alt="Newtons Ai & Hospitals Logo" width="30" height="30">
+                <span>Newtons <span class="brand-suffix">Ai &amp; Hospitals</span></span>
             </a>
             <ul class="nav-links">
-                <li><a href="#hero" class="active">Home</a></li>
                 <li><a href="#products">Products</a></li>
                 <li><a href="#guide">How it Works</a></li>
                 <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#specialties">Specialties</a></li>
+                <li><a href="#locations">Locations</a></li>
                 <li><a href="#download">Download</a></li>
             </ul>
             <div class="header-actions">
@@ -960,21 +905,24 @@
     <div class="mobile-overlay"></div>
     <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
         <div class="mobile-nav-header">
-            <span class="logo" style="font-size:1.1rem;">
-                <img src="logo.png" alt="Newtons Ai & Hospitals Logo" width="28" height="28" style="border-radius:8px;"> Newtons <span class="brand-suffix">Ai & Hospitals</span>
+            <span class="logo" style="font-size:0.98rem;">
+                <img src="logo.png" alt="Newtons Ai & Hospitals Logo" width="26" height="26">
+                <span>Newtons <span class="brand-suffix">Ai &amp; Hospitals</span></span>
             </span>
             <button class="icon-btn close-menu" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
         </div>
         <ul class="mobile-nav-links">
-            <li><a href="https://app.newtons.in" class="green"><i class="fa-solid fa-user-doctor"></i> Doctor's App</a></li>
-            <li><a href="https://hms.newtons.in" target="_blank" rel="noopener noreferrer" class="orange"><i class="fa-solid fa-hospital"></i> Hospital Management Software (HMS)</a></li>
-            <li><a href="https://hospital.newtons.in" target="_blank" rel="noopener noreferrer" class="purple"><i class="fa-solid fa-house-medical"></i> Newtons Hospitals</a></li>
+            <li><a href="https://hms.newtons.in" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-hospital"></i> Hospital Software (HMS)</a></li>
+            <li><a href="https://app.newtons.in"><i class="fa-solid fa-user-doctor"></i> Doctor's App</a></li>
+            <li><a href="https://hospital.newtons.in" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-house-medical"></i> Newtons Hospitals</a></li>
             <li><a href="https://cms.newtons.in" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-laptop-medical"></i> Clinic Software</a></li>
             <li><a href="https://consents.newtons.in" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-signature"></i> Consent Forms</a></li>
             <li class="divider"></li>
             <li><a href="#products"><i class="fa-solid fa-cubes"></i> Products</a></li>
             <li><a href="#guide"><i class="fa-solid fa-compass"></i> How it Works</a></li>
             <li><a href="#pricing"><i class="fa-solid fa-tag"></i> Pricing</a></li>
+            <li><a href="#specialties"><i class="fa-solid fa-notes-medical"></i> Specialties</a></li>
+            <li><a href="#locations"><i class="fa-solid fa-location-dot"></i> 5 Locations</a></li>
             <li><a href="#download"><i class="fa-solid fa-download"></i> Download App</a></li>
             <li><a href="#business"><i class="fa-solid fa-store"></i> Franchise</a></li>
         </ul>
@@ -985,380 +933,576 @@
         </div>
     </nav>
 
-    <section id="hero">
-        <div class="hero-bg">
-            <div class="hero-mesh"></div>
-            <div class="hero-grid-pattern"></div>
-            <div class="orb orb-1"></div>
-            <div class="orb orb-2"></div>
-            <div class="orb orb-3"></div>
-        </div>
+    <main>
+        <!-- HERO -->
+        <section id="hero">
+            <div class="container hero-content">
+                <img src="logo.png" alt="Newtons Ai & Hospitals Logo" class="hero-logo-lg" width="64" height="64">
+                <h1 class="hero-title">Hospital Management Software &amp; Clinical AI</h1>
+                <p class="hero-subtitle">Run your entire hospital with AI Scribe, lab sync, and billing—plus specialist care across 5 centers in Andhra Pradesh &amp; Telangana.</p>
 
-        <div class="container hero-content">
-            <img src="logo.png" alt="Newtons Ai & Hospitals Logo" class="hero-logo-lg" width="80" height="80">
-            <h1 class="sr-only">Newtons Ai & Hospitals - AI App for Doctors & Hospital Management Software (HMS)</h1>
-
-            <div class="hero-cta-area">
-                <div class="hero-cta-grid">
-                    <a href="https://app.newtons.in" class="btn btn-doc hero-btn-main">
-                        <i class="fa-solid fa-user-doctor"></i> Newtons Ai App for Doctors
-                    </a>
-
-                    <a href="https://hms.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-hosp hero-btn-main">
+                <div class="hero-primary-actions">
+                    <a href="https://hms.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                         <i class="fa-solid fa-hospital"></i> Hospital Management Software (HMS)
                     </a>
-                    
-                    <a href="https://hospital.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-patient">
-                        <i class="fa-solid fa-house-medical"></i> Newtons Hospitals
-                    </a>
-                    <a href="#download" class="btn btn-outline btn-download-text">
-                        <i class="fa-solid fa-download"></i> <span class="highlight-target">Download App</span>
-                    </a>
-                    <a href="https://cms.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-                        <i class="fa-solid fa-laptop-medical"></i> Clinic Software
-                    </a>
-                    <a href="https://neetpg.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-                        <i class="fa-solid fa-graduation-cap"></i> NeetPG/SS
-                    </a>
-                </div>
-            </div>
-
-            <div class="hero-trust">
-                <span class="trust-item"><i class="fa-solid fa-shield-halved"></i> Private &amp; Secure</span>
-                <span class="trust-item"><i class="fa-solid fa-star"></i> 4.8★ Rated</span>
-                <span class="trust-item"><i class="fa-solid fa-users"></i> 50,000+ Doctors</span>
-            </div>
-        </div>
-    </section>
-
-    <!-- PRODUCTS SECTION -->
-    <section id="products">
-        <div class="container">
-            <div class="section-header reveal">
-                <span class="section-badge neutral"><i class="fa-solid fa-cubes"></i> Products</span>
-                <h2>Built for Doctors, Hospitals &amp; Clinics</h2>
-                <p>Pick what fits you best — from a single doctor's room to a full hospital.</p>
-            </div>
-
-            <div class="split-grid">
-                <!-- CARD 1: DOCTOR -->
-                <div class="split-card doctor reveal reveal-delay-1">
-                    <div class="card-header-row">
-                        <div class="card-icon"><i class="fa-solid fa-brain"></i></div>
-                        <span class="badge badge-doc"><i class="fa-solid fa-circle" style="font-size:5px;"></i> For Doctors</span>
-                    </div>
-                    <h3>Doctor's AI Assistant</h3>
-                    <p class="sub-head">Helps doctors check symptoms and plan treatment faster.</p>
-                    <ul class="feature-list">
-                        <li>
-                            <span class="check-icon"><i class="fa-solid fa-check"></i></span>
-                            <span><strong>Patient History:</strong> Quick symptom questions &amp; summary.</span>
-                        </li>
-                        <li>
-                            <span class="check-icon"><i class="fa-solid fa-check"></i></span>
-                            <span><strong>Medicine Guide:</strong> Safe medicine &amp; dose suggestions.</span>
-                        </li>
-                        <li>
-                            <span class="check-icon"><i class="fa-solid fa-check"></i></span>
-                            <span><strong>Emergency Help:</strong> Early alerts for serious patients.</span>
-                        </li>
-                        <li>
-                            <span class="check-icon"><i class="fa-solid fa-check"></i></span>
-                            <span><strong>Doctor Decides:</strong> AI only suggests. You choose.</span>
-                        </li>
-                    </ul>
-                    <a href="https://app.newtons.in" class="card-btn btn-purple">
-                        Open Doctor's App <i class="fa-solid fa-arrow-right"></i>
+                    <a href="https://app.newtons.in" class="btn btn-secondary">
+                        <i class="fa-solid fa-user-doctor"></i> Newtons Ai App for Doctors
                     </a>
                 </div>
 
-                <!-- CARD 2: HOSPITAL (HMS) -->
-                <div class="split-card hospital reveal reveal-delay-2">
-                    <div class="card-header-row">
-                        <div class="card-icon"><i class="fa-solid fa-robot"></i></div>
-                        <span class="badge badge-hosp"><i class="fa-solid fa-circle" style="font-size:5px;"></i> For Hospitals</span>
+                <div class="hero-secondary-links">
+                    <a href="https://hospital.newtons.in" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-house-medical"></i> Newtons Hospitals</a>
+                    <a href="#locations"><i class="fa-solid fa-location-dot"></i> 5 Locations</a>
+                    <a href="#download"><i class="fa-solid fa-download"></i> Download App</a>
+                    <a href="https://cms.newtons.in" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-laptop-medical"></i> Clinic Software</a>
+                    <a href="https://neetpg.newtons.in" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-graduation-cap"></i> NeetPG/SS</a>
+                </div>
+
+                <div class="hero-trust">
+                    <span class="trust-item"><i class="fa-solid fa-hospital"></i> 5 Centers · AP &amp; TS</span>
+                    <span class="trust-item"><i class="fa-solid fa-users"></i> 10k+ Doctors</span>
+                    <span class="trust-item"><i class="fa-solid fa-star"></i> 4.8 Rated</span>
+                    <span class="trust-item"><i class="fa-solid fa-shield-halved"></i> Private &amp; Secure</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRODUCTS -->
+        <section id="products">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">Products</span>
+                    <h2>Built for Hospitals, Doctors &amp; Clinics</h2>
+                    <p>Pick what fits you best — from a full hospital to a single doctor's room.</p>
+                </div>
+
+                <div class="split-grid">
+                    <!-- CARD 1: HMS (PRIME) -->
+                    <div class="split-card featured">
+                        <div class="card-meta">
+                            <div class="card-icon"><i class="fa-solid fa-hospital"></i></div>
+                            <span class="badge">Primary · Hospitals</span>
+                        </div>
+                        <h3>Hospital Management (HMS)</h3>
+                        <p class="sub-head">Runs your whole hospital smoothly from entry to discharge.</p>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-check"></i><span><strong>AI Scribe:</strong> Listens and writes patient notes automatically.</span></li>
+                            <li><i class="fa-solid fa-check"></i><span><strong>Voice Check-In:</strong> Patients speak in their own language.</span></li>
+                            <li><i class="fa-solid fa-check"></i><span><strong>Lab Sync:</strong> Reports come straight from lab machines.</span></li>
+                            <li><i class="fa-solid fa-check"></i><span><strong>Stock &amp; Bills:</strong> Tracks medicines and makes the final bill.</span></li>
+                        </ul>
+                        <a href="https://hms.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            Open Hospital Software (HMS) <i class="fa-solid fa-arrow-right"></i>
+                        </a>
                     </div>
-                    <h3>Hospital Management (HMS)</h3>
-                    <p class="sub-head">Runs your whole hospital smoothly from entry to discharge.</p>
-                    <ul class="feature-list">
-                        <li>
-                            <span class="check-icon"><i class="fa-solid fa-check"></i></span>
-                            <span><strong>AI Scribe:</strong> Listens and writes patient notes automatically.</span>
-                        </li>
-                        <li>
-                            <span class="check-icon"><i class="fa-solid fa-check"></i></span>
-                            <span><strong>Voice Check-In:</strong> Patients speak in their own language.</span>
-                        </li>
-                        <li>
-                            <span class="check-icon"><i class="fa-solid fa-check"></i></span>
-                            <span><strong>Lab Sync:</strong> Reports come straight from lab machines.</span>
-                        </li>
-                        <li>
-                            <span class="check-icon"><i class="fa-solid fa-check"></i></span>
-                            <span><strong>Stock &amp; Bills:</strong> Tracks medicines and makes the final bill.</span>
-                        </li>
-                    </ul>
-                    <a href="https://hms.newtons.in" target="_blank" rel="noopener noreferrer" class="card-btn btn-orange">
-                        Open Hospital Software (HMS) <i class="fa-solid fa-arrow-right"></i>
+
+                    <!-- CARD 2: DOCTOR -->
+                    <div class="split-card">
+                        <div class="card-meta">
+                            <div class="card-icon"><i class="fa-solid fa-user-doctor"></i></div>
+                            <span class="badge">For Doctors</span>
+                        </div>
+                        <h3>Doctor's AI Assistant</h3>
+                        <p class="sub-head">Helps doctors check symptoms and plan treatment faster.</p>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-check"></i><span><strong>Patient History:</strong> Quick symptom questions &amp; summary.</span></li>
+                            <li><i class="fa-solid fa-check"></i><span><strong>Medicine Guide:</strong> Safe medicine &amp; dose suggestions.</span></li>
+                            <li><i class="fa-solid fa-check"></i><span><strong>Emergency Help:</strong> Early alerts for serious patients.</span></li>
+                            <li><i class="fa-solid fa-check"></i><span><strong>Doctor Decides:</strong> AI only suggests. You choose.</span></li>
+                        </ul>
+                        <a href="https://app.newtons.in" class="btn btn-secondary">
+                            Open Doctor's App <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <!-- CARD 3: CMS -->
+                    <div class="split-card">
+                        <div class="card-meta">
+                            <div class="card-icon"><i class="fa-solid fa-desktop"></i></div>
+                            <span class="badge">For Clinics</span>
+                        </div>
+                        <h3>Clinic Software</h3>
+                        <p class="sub-head">Run your small clinic without extra devices or paperwork.</p>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-check"></i><span><strong>Visits &amp; Slips:</strong> Register patients and print prescriptions.</span></li>
+                            <li><i class="fa-solid fa-check"></i><span><strong>Pharmacy &amp; Lab:</strong> Track medicine stock and lab reports.</span></li>
+                            <li><i class="fa-solid fa-check"></i><span><strong>Easy Billing:</strong> One place for bills and consent forms.</span></li>
+                            <li><i class="fa-solid fa-check"></i><span><strong>Certificates:</strong> Print sick notes and letters in one click.</span></li>
+                        </ul>
+                        <a href="https://cms.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                            Open Clinic Software <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HOW IT WORKS -->
+        <section id="guide" class="bg-surface">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">How It Works</span>
+                    <h2>Easy in 3 Simple Steps</h2>
+                    <p>No complicated setup. Start using it in minutes.</p>
+                </div>
+
+                <div class="tab-nav">
+                    <button class="tab-btn active" onclick="openTab(event, 'workflow-hms')">Hospital HMS</button>
+                    <button class="tab-btn" onclick="openTab(event, 'workflow-doc')">Doctor's App</button>
+                    <button class="tab-btn" onclick="openTab(event, 'workflow-cms')">Clinic Software</button>
+                </div>
+
+                <div id="workflow-hms" class="tab-panel active">
+                    <div class="grid">
+                        <div class="card">
+                            <h4><span class="step-num">1</span> AI Scribe &amp; Voice</h4>
+                            <p>Patients speak in their own language. AI Scribe writes visit notes automatically and queues tests.</p>
+                        </div>
+                        <div class="card">
+                            <h4><span class="step-num">2</span> Auto Lab Reports</h4>
+                            <p>Test results come straight from lab machines. Unusual values are highlighted with suggested updates.</p>
+                        </div>
+                        <div class="card">
+                            <h4><span class="step-num">3</span> Auto Stock &amp; Bill</h4>
+                            <p>Medicines update in stock automatically, and one clear bill is ready when the patient leaves.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="workflow-doc" class="tab-panel">
+                    <div class="grid">
+                        <div class="card">
+                            <h4><span class="step-num">1</span> Enter Symptoms</h4>
+                            <p>Type why the patient is visiting. AI suggests what to ask and gives you a neat summary.</p>
+                        </div>
+                        <div class="card">
+                            <h4><span class="step-num">2</span> Plan Treatment</h4>
+                            <p>See standard treatment steps, safe doses, and drug warnings. You write the final prescription.</p>
+                        </div>
+                        <div class="card">
+                            <h4><span class="step-num">3</span> Emergency Help</h4>
+                            <p>Enter vital signs to spot risks early and get quick care steps for critical patients.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="workflow-cms" class="tab-panel">
+                    <div class="grid">
+                        <div class="card">
+                            <h4><span class="step-num">1</span> Register &amp; Prescribe</h4>
+                            <p>Add patients, print visit slips, and write prescriptions from any regular computer.</p>
+                        </div>
+                        <div class="card">
+                            <h4><span class="step-num">2</span> Lab, Store &amp; Consents</h4>
+                            <p>Print lab reports, track medicine stock, and save signed patient consent forms.</p>
+                        </div>
+                        <div class="card">
+                            <h4><span class="step-num">3</span> Bills &amp; Letters</h4>
+                            <p>Make bills and print referral letters or sick-leave certificates from one screen.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRICING -->
+        <section id="pricing">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">Pricing</span>
+                    <h2>Simple Pricing</h2>
+                    <p>No hidden fees. Cancel anytime.</p>
+                </div>
+
+                <div class="pricing-grid">
+                    <div class="price-card featured">
+                        <h3>Hospital Management (HMS)</h3>
+                        <p class="price-desc">For hospitals &amp; nursing homes.</p>
+                        <div class="price-row">
+                            <span class="price-amount">₹990</span>
+                            <span class="price-period">/ month</span>
+                        </div>
+                        <div class="price-alt">
+                            <span>or <strong>₹9,999</strong> / year</span>
+                            <span class="save-badge">Save 15%</span>
+                        </div>
+                        <div class="price-divider"></div>
+                        <ul class="price-features">
+                            <li><i class="fa-solid fa-check"></i> AI Scribe (Auto-Writes Notes)</li>
+                            <li><i class="fa-solid fa-check"></i> Voice Check-In in Any Language</li>
+                            <li><i class="fa-solid fa-check"></i> Direct Lab Machine Sync</li>
+                            <li><i class="fa-solid fa-check"></i> Smart Treatment Updates</li>
+                            <li><i class="fa-solid fa-check"></i> Auto Medicine Stock &amp; Billing</li>
+                        </ul>
+                        <a href="https://hms.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Set Up Hospital HMS</a>
+                    </div>
+
+                    <div class="price-card">
+                        <h3>Doctor's App</h3>
+                        <p class="price-desc">For individual doctors.</p>
+                        <div class="price-row">
+                            <span class="price-amount">₹500</span>
+                            <span class="price-period">/ month</span>
+                        </div>
+                        <div class="price-alt">
+                            <span>or <strong>₹3,000</strong> / year</span>
+                            <span class="save-badge">Save 50%</span>
+                        </div>
+                        <div class="price-divider"></div>
+                        <ul class="price-features">
+                            <li><i class="fa-solid fa-check"></i> Symptom &amp; History Helper</li>
+                            <li><i class="fa-solid fa-check"></i> Medicine &amp; Dose Guide</li>
+                            <li><i class="fa-solid fa-check"></i> Emergency Care Alerts</li>
+                            <li><i class="fa-solid fa-check"></i> Drug Safety Checks</li>
+                            <li><i class="fa-solid fa-check"></i> Unlimited Patients</li>
+                        </ul>
+                        <a href="https://app.newtons.in" class="btn btn-secondary">Get Started</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CLINICAL SPECIALTIES / DISEASES -->
+        <section id="specialties" class="bg-surface">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">Clinical Specialties · Dr. Shiva Kolli</span>
+                    <h2>Conditions Treated at Newtons Hospitals</h2>
+                    <p>Select a condition to view evaluation and monitoring care across our outpatient and hospital centers.</p>
+                </div>
+
+                <div class="spec-layout">
+                    <div class="spec-index" role="tablist" aria-label="Chronic Care Specialties" id="specTabs"></div>
+                    <div role="tabpanel" id="specPanel" aria-live="polite"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HOSPITAL LOCATIONS -->
+        <section id="locations">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">5 Centers · AP &amp; Telangana</span>
+                    <h2>Newtons Hospitals Locations</h2>
+                    <p>4 centers in Andhra Pradesh (Nandigama main hub, Kanchikacherla, Jaggayyapeta, Chandarlapadu) and Madhira in Telangana.</p>
+                </div>
+
+                <div class="loc-bar">
+                    <span class="loc-status" id="locStatus">Find the closest center to your location.</span>
+                    <button type="button" class="btn btn-outline btn-sm" id="locateBtn">
+                        <i class="fa-solid fa-location-crosshairs"></i> Find Nearest Branch
+                    </button>
+                </div>
+
+                <div class="branch-list" id="branchList"></div>
+
+                <div class="loc-foot">
+                    <span>
+                        Chief Consultant: <strong>Dr. Shiva Kolli</strong> · Helpline:
+                        <a href="tel:+916363111328" class="inline-link mono">+91 63631 11328</a>
+                    </span>
+                    <a href="https://hospital.newtons.in" target="_blank" rel="noopener noreferrer" class="inline-link">hospital.newtons.in</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- DOWNLOAD -->
+        <section id="download" class="bg-surface">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">Download</span>
+                    <h2>Get the Doctor's App</h2>
+                    <p>Use it on your phone, tablet, or computer.</p>
+                </div>
+
+                <div class="download-grid">
+                    <div class="download-card">
+                        <div class="download-icon"><i class="fa-brands fa-google-play"></i></div>
+                        <h3>Android</h3>
+                        <p>For Android phones &amp; tablets.</p>
+                        <a href="https://androidapps.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            <i class="fa-brands fa-google-play"></i> Get on Google Play
+                        </a>
+                    </div>
+                    <div class="download-card">
+                        <div class="download-icon"><i class="fa-brands fa-apple"></i></div>
+                        <h3>iPhone / iPad</h3>
+                        <p>Open → Share → "Add to Home Screen".</p>
+                        <a href="https://app.newtons.in" class="btn btn-outline">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Open Web App
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FRANCHISE -->
+        <section id="business">
+            <div class="container business-content">
+                <span class="section-eyebrow">Partner With Us</span>
+                <h2>Start Your Own Smart Clinic or Hospital</h2>
+                <p>Open a modern clinic or hospital with our software, equipment, and full staff training included.</p>
+                <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:0.65rem;">
+                    <a href="https://store.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                        <i class="fa-solid fa-store"></i> Explore Franchises
                     </a>
+                    <button type="button" class="btn btn-outline" data-open-consult data-mode="hospital">
+                        Hospital Advisory Inquiry
+                    </button>
                 </div>
-
-                <!-- CARD 3: CMS -->
-                <div class="split-card cms reveal reveal-delay-3">
-                    <div class="card-header-row">
-                        <div class="card-icon"><i class="fa-solid fa-desktop"></i></div>
-                        <span class="badge badge-cms"><i class="fa-solid fa-circle" style="font-size:5px;"></i> For Clinics</span>
-                    </div>
-                    <h3>Clinic Software</h3>
-                    <p class="sub-head">Run your small clinic without extra devices or paperwork.</p>
-                    <ul class="feature-list">
-                        <li>
-                            <span class="check-icon"><i class="fa-solid fa-check"></i></span>
-                            <span><strong>Visits &amp; Slips:</strong> Register patients and print prescriptions.</span>
-                        </li>
-                        <li>
-                            <span class="check-icon"><i class="fa-solid fa-check"></i></span>
-                            <span><strong>Pharmacy &amp; Lab:</strong> Track medicine stock and lab reports.</span>
-                        </li>
-                        <li>
-                            <span class="check-icon"><i class="fa-solid fa-check"></i></span>
-                            <span><strong>Easy Billing:</strong> One place for bills and consent forms.</span>
-                        </li>
-                        <li>
-                            <span class="check-icon"><i class="fa-solid fa-check"></i></span>
-                            <span><strong>Certificates:</strong> Print sick notes and letters in one click.</span>
-                        </li>
-                    </ul>
-                    <a href="https://cms.newtons.in" target="_blank" rel="noopener noreferrer" class="card-btn btn-subtle">
-                        Open Clinic Software <i class="fa-solid fa-arrow-right"></i>
-                    </a>
+                <div class="business-meta">
+                    <span><i class="fa-solid fa-check"></i> Smart Medicine Stock</span>
+                    <span><i class="fa-solid fa-check"></i> Automatic Billing</span>
+                    <span><i class="fa-solid fa-check"></i> Hardware Included</span>
+                    <span><i class="fa-solid fa-check"></i> Staff Training</span>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <section id="guide" class="bg-surface">
-        <div class="container">
-            <div class="section-header reveal">
-                <span class="section-badge green"><i class="fa-solid fa-compass"></i> How It Works</span>
-                <h2>Easy in 3 Simple Steps</h2>
-                <p>No complicated setup. Start using it in minutes.</p>
-            </div>
-
-            <div class="tab-nav reveal">
-                <button class="tab-btn active" onclick="openTab(event, 'workflow-doc')">
-                    <i class="fa-solid fa-user-doctor" style="margin-right:4px;"></i> Doctor's App
-                </button>
-                <button class="tab-btn" onclick="openTab(event, 'workflow-hms')">
-                    <i class="fa-solid fa-hospital" style="margin-right:4px;"></i> Hospital HMS
-                </button>
-                <button class="tab-btn" onclick="openTab(event, 'workflow-cms')">
-                    <i class="fa-solid fa-desktop" style="margin-right:4px;"></i> Clinic Software
-                </button>
-            </div>
-
-            <div id="workflow-doc" class="tab-panel active">
-                <div class="grid">
-                    <div class="card purple-top reveal reveal-delay-1">
-                        <h4><span class="step-num">1</span> Enter Symptoms</h4>
-                        <p>Type why the patient is visiting. AI suggests what to ask and gives you a neat summary.</p>
-                    </div>
-                    <div class="card purple-top reveal reveal-delay-2">
-                        <h4><span class="step-num">2</span> Plan Treatment</h4>
-                        <p>See standard treatment steps, safe doses, and drug warnings. You write the final prescription.</p>
-                    </div>
-                    <div class="card purple-top reveal reveal-delay-3">
-                        <h4><span class="step-num">3</span> Emergency Help</h4>
-                        <p>Enter vital signs to spot risks early and get quick care steps for critical patients.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div id="workflow-hms" class="tab-panel">
-                <div class="grid">
-                    <div class="card orange-top reveal reveal-delay-1">
-                        <h4><span class="step-num">1</span> AI Scribe &amp; Voice</h4>
-                        <p>Patients speak in their own language. <strong>AI Scribe</strong> writes the visit notes automatically, and tests are queued.</p>
-                    </div>
-                    <div class="card orange-top reveal reveal-delay-2">
-                        <h4><span class="step-num">2</span> Auto Lab Reports</h4>
-                        <p>Test results come straight from lab machines. AI highlights anything unusual and suggests updates.</p>
-                    </div>
-                    <div class="card orange-top reveal reveal-delay-3">
-                        <h4><span class="step-num">3</span> Auto Stock &amp; Bill</h4>
-                        <p>Medicines update in stock automatically, and one clear bill is ready the moment the patient leaves.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div id="workflow-cms" class="tab-panel">
-                <div class="grid">
-                    <div class="card muted-top reveal reveal-delay-1">
-                        <h4><span class="step-num">1</span> Register &amp; Prescribe</h4>
-                        <p>Add patients, print visit slips, and write prescriptions from any regular computer.</p>
-                    </div>
-                    <div class="card muted-top reveal reveal-delay-2">
-                        <h4><span class="step-num">2</span> Lab, Store &amp; Consents</h4>
-                        <p>Print lab reports, track medicine stock, and save signed patient consent forms.</p>
-                    </div>
-                    <div class="card muted-top reveal reveal-delay-3">
-                        <h4><span class="step-num">3</span> Bills &amp; Letters</h4>
-                        <p>Make bills and print referral letters or sick-leave certificates from one screen.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="pricing">
-        <div class="container">
-            <div class="section-header reveal">
-                <span class="section-badge neutral"><i class="fa-solid fa-tag"></i> Pricing</span>
-                <h2>Simple Pricing</h2>
-                <p>No hidden fees. Cancel anytime.</p>
-            </div>
-
-            <div class="pricing-grid">
-                <div class="price-card purple reveal reveal-delay-1">
-                    <div class="price-icon"><i class="fa-solid fa-user-doctor"></i></div>
-                    <h3>Doctor's App</h3>
-                    <p class="price-desc">For individual doctors.</p>
-                    <div class="price-block">
-                        <span class="price-amount">₹500</span>
-                        <span class="price-period">/ month</span>
-                    </div>
-                    <div class="price-or">or</div>
-                    <div class="price-alt">
-                        <span class="price-amount">₹3,000</span>
-                        <span class="price-period">/ year</span>
-                        <span class="save-badge purple">SAVE 50%</span>
-                    </div>
-                    <div class="price-divider"></div>
-                    <ul class="price-features">
-                        <li><i class="fa-solid fa-check"></i> Symptom &amp; History Helper</li>
-                        <li><i class="fa-solid fa-check"></i> Medicine &amp; Dose Guide</li>
-                        <li><i class="fa-solid fa-check"></i> Emergency Care Alerts</li>
-                        <li><i class="fa-solid fa-check"></i> Drug Safety Checks</li>
-                        <li><i class="fa-solid fa-check"></i> Unlimited Patients</li>
-                    </ul>
-                    <a href="https://app.newtons.in" class="btn btn-doc">Get Started</a>
-                </div>
-
-                <div class="price-card orange reveal reveal-delay-2">
-                    <div class="price-icon"><i class="fa-solid fa-hospital"></i></div>
-                    <h3>Hospital Management (HMS)</h3>
-                    <p class="price-desc">For hospitals &amp; nursing homes.</p>
-                    <div class="price-block">
-                        <span class="price-amount">₹990</span>
-                        <span class="price-period">/ month</span>
-                    </div>
-                    <div class="price-or">or</div>
-                    <div class="price-alt">
-                        <span class="price-amount">₹9,999</span>
-                        <span class="price-period">/ year</span>
-                        <span class="save-badge orange">SAVE 15%</span>
-                    </div>
-                    <div class="price-divider"></div>
-                    <ul class="price-features">
-                        <li><i class="fa-solid fa-check"></i> AI Scribe (Auto-Writes Notes)</li>
-                        <li><i class="fa-solid fa-check"></i> Voice Check-In in Any Language</li>
-                        <li><i class="fa-solid fa-check"></i> Direct Lab Machine Sync</li>
-                        <li><i class="fa-solid fa-check"></i> Smart Treatment Updates</li>
-                        <li><i class="fa-solid fa-check"></i> Auto Medicine Stock &amp; Billing</li>
-                    </ul>
-                    <a href="https://hms.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-hosp">Set Up Hospital HMS</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="download" class="bg-surface">
-        <div class="container">
-            <div class="section-header reveal">
-                <span class="section-badge purple"><i class="fa-solid fa-download"></i> Download</span>
-                <h2>Get the Doctor's App</h2>
-                <p>Use it on your phone, tablet, or computer.</p>
-            </div>
-
-            <div class="download-grid">
-                <div class="download-card reveal reveal-delay-1">
-                    <div class="download-icon android"><i class="fa-brands fa-google-play"></i></div>
-                    <h3>Android</h3>
-                    <p>For Android phones &amp; tablets.</p>
-                    <a href="https://androidapps.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-doc" style="width:100%;">
-                        <i class="fa-brands fa-google-play"></i> Get on Google Play
-                    </a>
-                </div>
-                <div class="download-card reveal reveal-delay-2">
-                    <div class="download-icon apple"><i class="fa-brands fa-apple"></i></div>
-                    <h3>iPhone / iPad</h3>
-                    <p>Open → Share → "Add to Home Screen".</p>
-                    <a href="https://app.newtons.in" class="btn btn-outline" style="width:100%; font-size:0.95rem; padding:0.85rem 1.2rem;">
-                        <i class="fa-solid fa-arrow-up-right-from-square"></i> Open Web App
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="business">
-        <div class="business-bg"></div>
-        <div class="container business-content reveal">
-            <span class="section-badge neutral"><i class="fa-solid fa-rocket"></i> Partner With Us</span>
-            <h2>Start Your Own Smart Clinic or Hospital</h2>
-            <p>Open a modern clinic or hospital with our software, equipment, and full staff training included.</p>
-            <a href="https://store.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-franchise">
-                <i class="fa-solid fa-store"></i> Explore Clinic &amp; Hospital Franchises
-            </a>
-            <div class="business-features">
-                <span class="biz-chip"><i class="fa-solid fa-check-circle"></i> Smart Medicine Stock</span>
-                <span class="biz-chip"><i class="fa-solid fa-check-circle"></i> Automatic Billing</span>
-                <span class="biz-chip"><i class="fa-solid fa-check-circle"></i> Hardware Included</span>
-                <span class="biz-chip"><i class="fa-solid fa-check-circle"></i> Staff Training Included</span>
-            </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <footer>
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-brand">
-                    <h3><img src="logo.png" alt="Newtons Ai & Hospitals Logo" width="28" height="28" style="border-radius:8px;"> Newtons Ai &amp; Hospitals</h3>
+                    <h3><img src="logo.png" alt="Newtons Ai & Hospitals Logo" width="24" height="24" style="border-radius:6px;"> Newtons Ai &amp; Hospitals</h3>
                     <p>"AI won't replace doctors. But doctors who use AI will replace those who don't."</p>
+                    <div class="footer-contact">
+                        <span>Helpline: <a href="tel:+916363111328" class="mono">+91 63631 11328</a></span>
+                        <span>Clinical / Advisory: <a href="mailto:shiva@newtons.in">shiva@newtons.in</a></span>
+                        <span>Support: <a href="mailto:support@newtons.in">support@newtons.in</a></span>
+                    </div>
                 </div>
                 <div class="footer-col">
-                    <h4>Products</h4>
+                    <h4>Products &amp; Care</h4>
                     <ul class="footer-links">
-                        <li><a href="https://app.newtons.in"><span class="link-dot green"></span> Doctor's App</a></li>
-                        <li><a href="https://hms.newtons.in" target="_blank" rel="noopener noreferrer"><span class="link-dot orange"></span> Hospital Management Software (HMS)</a></li>
-                        <li><a href="https://hospital.newtons.in" target="_blank" rel="noopener noreferrer"><span class="link-dot purple"></span> Newtons Hospitals</a></li>
+                        <li><a href="https://hms.newtons.in" target="_blank" rel="noopener noreferrer">Hospital Management Software (HMS)</a></li>
+                        <li><a href="https://app.newtons.in">Doctor's App</a></li>
+                        <li><a href="https://hospital.newtons.in" target="_blank" rel="noopener noreferrer">Newtons Hospitals</a></li>
                         <li><a href="https://cms.newtons.in" target="_blank" rel="noopener noreferrer">Clinic Software</a></li>
-                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#specialties">Chronic Care Specialties</a></li>
                         <li><a href="https://neetpg.newtons.in" target="_blank" rel="noopener noreferrer">NEET PG Prep</a></li>
                         <li><a href="https://consents.newtons.in" target="_blank" rel="noopener noreferrer">Consent Forms</a></li>
                     </ul>
                 </div>
                 <div class="footer-col">
-                    <h4>Support</h4>
+                    <h4>Centers &amp; Support</h4>
                     <ul class="footer-links">
+                        <li><a href="#locations">5 Hospital Locations</a></li>
                         <li><a href="#guide">How It Works</a></li>
-                        <li><a href="mailto:support@newtons.in">Contact Us</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
                         <li><a href="#business">Hospital Franchise</a></li>
                         <li><a href="https://store.newtons.in" target="_blank" rel="noopener noreferrer">Equipment Store</a></li>
                     </ul>
                 </div>
             </div>
             <div class="footer-bottom">
-                &copy; <span id="year">2026</span> Newtons Ai &amp; Hospitals. All Rights Reserved.
+                &copy; <span id="year">2026</span> Newtons Ai &amp; Hospitals · Dr. Shiva Kolli. All Rights Reserved.
             </div>
         </div>
     </footer>
 
+    <!-- Consultation Modal -->
+    <div class="overlay" id="consultOverlay" role="dialog" aria-modal="true" aria-labelledby="consultTitle">
+        <div class="modal-card">
+            <div class="modal-head">
+                <div>
+                    <h3 id="consultTitle">Request Consultation</h3>
+                    <p>Send directly via WhatsApp or Email to Dr. Shiva Kolli's desk.</p>
+                </div>
+                <button class="icon-btn" id="consultClose" type="button" aria-label="Close">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div class="seg-switch" role="tablist" aria-label="Inquiry Type">
+                <button class="seg-btn active" type="button" role="tab" aria-selected="true" data-consult-mode="patient">Patient Visit</button>
+                <button class="seg-btn" type="button" role="tab" aria-selected="false" data-consult-mode="hospital">Hospital / Advisory</button>
+            </div>
+
+            <form id="consultForm">
+                <div class="field">
+                    <label for="cName">Name / Organization</label>
+                    <input type="text" id="cName" placeholder="e.g., Ramesh Kumar or City Hospital" required>
+                </div>
+                <div class="field" id="conditionField">
+                    <label for="cCondition">Primary Health Focus</label>
+                    <select id="cCondition"></select>
+                </div>
+                <div class="field">
+                    <label for="cRegion">Preferred Branch / Region</label>
+                    <select id="cRegion"></select>
+                </div>
+                <div class="field">
+                    <label for="cNote">Note (Optional)</label>
+                    <textarea id="cNote" placeholder="Preferred timing or brief context…"></textarea>
+                </div>
+                <div class="modal-actions">
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                    </button>
+                    <button type="button" class="btn btn-outline" id="sendEmail">
+                        <i class="fa-regular fa-envelope"></i> Email
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
     <script>
+        /* ========== DATA FROM DR. SHIVA KOLLI / NEWTONS HOSPITALS ========== */
+        const CONTACT = {
+            waNumber: '916363111328',
+            email: 'shiva@newtons.in'
+        };
+
+        const BRANCHES = [
+            {
+                id: 'nandigama',
+                name: 'Nandigama Branch',
+                option: 'Nandigama Branch (AP)',
+                state: 'AP · Main',
+                addr: 'Kaalavakatta Road, Near KVR College, Nandigama 521185, AP',
+                lat: 16.7663,
+                lon: 80.2922,
+                link: 'https://maps.app.goo.gl/KcXwc2S9wxxdP7L78'
+            },
+            {
+                id: 'madhira',
+                name: 'Madhira Branch',
+                option: 'Madhira Branch (TS)',
+                state: 'TS',
+                addr: 'Main Road, Madhira, Telangana',
+                lat: 17.0321,
+                lon: 80.3626,
+                link: 'https://maps.app.goo.gl/LqNdd9KyEroNP8iS7'
+            },
+            {
+                id: 'kanchikacherla',
+                name: 'Kanchikacherla Branch',
+                option: 'Kanchikacherla Branch (AP)',
+                state: 'AP',
+                addr: 'Newtons AI & Hospitals, Kanchikacherla, AP',
+                lat: 16.685609044818516,
+                lon: 80.38905752049456,
+                link: 'https://www.google.com/maps/search/Newtons+AI+%26+Hospitals+Kanchikacherla'
+            },
+            {
+                id: 'jaggayyapeta',
+                name: 'Jaggayyapeta Branch',
+                option: 'Jaggayyapeta Branch (AP)',
+                state: 'AP',
+                addr: 'Town Center, Jaggayyapeta, Andhra Pradesh',
+                lat: 16.8938,
+                lon: 80.1012,
+                link: 'https://www.google.com/maps/search/Newtons+Ai+Hospital+Jaggayyapeta'
+            },
+            {
+                id: 'chandarlapadu',
+                name: 'Chandarlapadu Branch',
+                option: 'Chandarlapadu Branch (AP)',
+                state: 'AP',
+                addr: 'Main Road, Chandarlapadu, Andhra Pradesh 521182',
+                lat: 16.693951843121464,
+                lon: 80.20405008990028,
+                link: 'https://maps.app.goo.gl/njnDZRqQh569hovJ6'
+            }
+        ];
+
+        const SPECIALTIES = [
+            {
+                id: 'diabetes', name: 'Diabetes', option: 'Diabetes', code: 'Metabolic Care',
+                desc: 'Individualized control of blood glucose and long-term metabolic risk — built for durable stability, complication prevention, and daily sustainability.',
+                points: [
+                    ['Glycemic Optimization', 'Tailored regimen design and dose refinement aligned with daily routines.'],
+                    ['Complication Screening', 'Proactive renal, retinal, cardiac, and neuropathy risk checks.'],
+                    ['Multi-Morbidity Balance', 'Coordinated care alongside hypertension, CKD, or heart failure.'],
+                    ['Structured Follow-Up', 'Trend-driven monitoring instead of isolated single-reading checks.']
+                ],
+                note: 'Available across all 5 Newtons Hospitals branches'
+            },
+            {
+                id: 'ra', name: 'Rheumatoid Arthritis', option: 'Rheumatoid Arthritis', code: 'Autoimmune / Joint',
+                desc: 'Targeted diagnostic evaluation and structured long-term control of inflammatory joint disease — reducing pain, calming flares, and protecting mobility.',
+                points: [
+                    ['Early Identification', 'Distinguishing inflammatory arthritis from degenerative wear.'],
+                    ['Flare Stabilization', 'Timely symptom control and inflammation tracking over time.'],
+                    ['Joint Preservation', 'Long-term strategies focused on protecting function and comfort.'],
+                    ['Safety Monitoring', 'Regular laboratory review alongside ongoing chronic therapy.']
+                ],
+                note: 'Evidence-backed long-term autoimmune care'
+            },
+            {
+                id: 'hypertension', name: 'Hypertension', option: 'Hypertension', code: 'Cardiovascular Risk',
+                desc: 'Precision blood pressure evaluation and control — including resistant or labile hypertension — integrated with heart, kidney, and vascular protection.',
+                points: [
+                    ['Accurate Profiling', 'Correlating clinic readings with longitudinal home trends.'],
+                    ['Resistant Cases', 'Systematic review for secondary causes and regimen optimization.'],
+                    ['Organ Protection', 'Reducing cumulative strain on kidneys, heart, and brain.'],
+                    ['Lifestyle Alignment', 'Practical sodium, weight, and stress guidance built to last.']
+                ],
+                note: 'Cardiovascular & renal risk prevention'
+            },
+            {
+                id: 'anemia', name: 'Anemia', option: 'Anemia', code: 'Hematologic Care',
+                desc: 'Root-cause evaluation beyond surface hemoglobin values — identifying iron-deficiency, nutritional, chronic-disease, and complex overlapping drivers.',
+                points: [
+                    ['Root-Cause Workup', 'Pinpointing deficiency, blood loss, or systemic contributors.'],
+                    ['Tailored Correction', 'Matched oral or supervised hospital-based replenishment plans.'],
+                    ['CKD & Chronic Links', 'Specialized management in kidney and inflammatory disease.'],
+                    ['Recovery Tracking', 'Clear milestones confirming durable hemoglobin restoration.']
+                ],
+                note: 'Acute & chronic anemia evaluation'
+            },
+            {
+                id: 'ckd', name: 'Chronic Kidney Disease (CKD)', option: 'Chronic Kidney Disease (CKD)', code: 'Renal Care',
+                desc: 'Early detection and disciplined renal preservation protocols designed to slow progression, balance electrolytes, and ensure medication safety at every stage.',
+                points: [
+                    ['Early Detection', 'Proactive screening in diabetes, hypertension, and high-risk adults.'],
+                    ['Progression Control', 'Renal-protective therapy aligned with strict BP and sugar targets.'],
+                    ['Medication Safety', 'Kidney-safe dosing adjustments across concurrent prescriptions.'],
+                    ['Continuity Planning', 'Coordinated inpatient and outpatient care for advanced stages.']
+                ],
+                note: 'Protective care across early to advanced CKD'
+            },
+            {
+                id: 'hf', name: 'Heart Failure', option: 'Heart Failure', code: 'Cardiac Care',
+                desc: 'Guideline-directed care for chronic and decompensated heart failure — uniting stabilization, fluid balance, symptom relief, and structured recovery.',
+                points: [
+                    ['Symptom Stabilization', 'Addressing breathlessness, fatigue, and fluid overload promptly.'],
+                    ['Guideline Therapy', 'Stepwise optimization of evidence-based cardiac regimens.'],
+                    ['Readmission Prevention', 'Early-warning monitoring and timely outpatient adjustments.'],
+                    ['Cardiorenal Sync', 'Safely balancing heart and kidney priorities together.']
+                ],
+                note: 'OPD, inpatient & critical care coordination'
+            },
+            {
+                id: 'other', name: 'Complex Chronic Care', option: 'Other Major Chronic Health Issue', code: 'Multi-Morbidity',
+                desc: 'Unified adult medicine oversight where metabolic, cardiac, renal, autoimmune, and systemic conditions overlap — managed under one coherent plan.',
+                points: [
+                    ['Unified Review', 'Reconciling multiple diagnoses and prescriptions into one plan.'],
+                    ['Preventive Focus', 'Longitudinal surveillance catching deterioration early.'],
+                    ['Complex Diagnostics', 'Structured clinical reasoning supported by Newtons AI insights.'],
+                    ['Hospital Readiness', 'Seamless escalation across all 5 AP & Telangana centers.']
+                ],
+                note: 'Chief Consultant oversight for complex cases'
+            }
+        ];
+
+        function openTab(evt, tabName) {
+            document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+            const target = document.getElementById(tabName);
+            if (target) target.classList.add('active');
+            evt.currentTarget.classList.add('active');
+        }
+
         document.addEventListener('DOMContentLoaded', () => {
             const yearEl = document.getElementById('year');
             if (yearEl) yearEl.textContent = new Date().getFullYear();
 
+            /* Theme toggle */
             const body = document.body;
             const themeIcons = document.querySelectorAll('.theme-toggle i, #mobile-theme-toggle i');
             const savedTheme = localStorage.getItem('theme');
@@ -1372,11 +1516,21 @@
                 });
             }
             if (savedTheme === 'dark' || (!savedTheme && prefersDark)) setTheme(true);
-
             document.querySelectorAll('.theme-toggle, #mobile-theme-toggle').forEach(btn => {
                 btn.addEventListener('click', () => setTheme(!body.classList.contains('dark-theme')));
             });
 
+            /* Toast */
+            const toast = document.getElementById('toast');
+            let toastTimer;
+            const showToast = (msg) => {
+                toast.textContent = msg;
+                toast.classList.add('show');
+                clearTimeout(toastTimer);
+                toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
+            };
+
+            /* Mobile drawer */
             const mobileNav = document.querySelector('.mobile-nav');
             const overlay = document.querySelector('.mobile-overlay');
             const mobileToggleBtn = document.querySelector('.mobile-toggle');
@@ -1385,83 +1539,36 @@
                 const isOpen = open !== undefined ? open : !mobileNav.classList.contains('open');
                 mobileNav.classList.toggle('open', isOpen);
                 overlay.classList.toggle('open', isOpen);
-                if (mobileToggleBtn) {
-                    mobileToggleBtn.setAttribute('aria-expanded', isOpen);
-                }
+                if (mobileToggleBtn) mobileToggleBtn.setAttribute('aria-expanded', isOpen);
                 document.body.style.overflow = isOpen ? 'hidden' : '';
             }
-
             mobileToggleBtn?.addEventListener('click', () => toggleMenu(true));
             document.querySelector('.close-menu')?.addEventListener('click', () => toggleMenu(false));
             overlay?.addEventListener('click', () => toggleMenu(false));
 
-            document.addEventListener('keydown', (e) => {
-                if (e.key === 'Escape' && mobileNav.classList.contains('open')) {
-                    toggleMenu(false);
-                }
-            });
-
-            function scrollToElement(target) {
-                const headerOffset = 80;
-                const elementPosition = target.getBoundingClientRect().top;
-                const offsetPosition = Math.max(0, elementPosition + window.pageYOffset - headerOffset);
-
-                window.scrollTo({
-                    top: offsetPosition,
-                    behavior: 'smooth'
-                });
-            }
-
+            /* Smooth anchor navigation */
             document.querySelectorAll('a[href^="#"]').forEach(anchor => {
                 anchor.addEventListener('click', function(e) {
                     const href = this.getAttribute('href');
                     if (!href || href === '#') return;
-                    
                     const target = document.querySelector(href);
                     if (target) {
                         e.preventDefault();
-                        
                         this.blur();
-                        if (document.activeElement && document.activeElement.blur) {
-                            document.activeElement.blur();
-                        }
-
-                        if (mobileNav.classList.contains('open')) {
-                            toggleMenu(false);
-                            requestAnimationFrame(() => {
-                                scrollToElement(target);
-                            });
-                        } else {
-                            scrollToElement(target);
-                        }
-
+                        if (mobileNav.classList.contains('open')) toggleMenu(false);
+                        const offsetPosition = Math.max(0, target.getBoundingClientRect().top + window.pageYOffset - 72);
+                        window.scrollTo({ top: offsetPosition, behavior: 'smooth' });
                         history.pushState(null, null, href);
                     }
                 });
             });
 
-            if (window.location.hash) {
-                const initialTarget = document.querySelector(window.location.hash);
-                if (initialTarget) {
-                    setTimeout(() => {
-                        scrollToElement(initialTarget);
-                    }, 150);
-                }
-            }
-
+            /* Header shadow & active nav link */
             const header = document.getElementById('main-header');
-            let isScrolling = false;
             window.addEventListener('scroll', () => {
-                if (!isScrolling) {
-                    window.requestAnimationFrame(() => {
-                        header.classList.toggle('scrolled', window.scrollY > 40);
-                        isScrolling = false;
-                    });
-                    isScrolling = true;
-                }
+                header.classList.toggle('scrolled', window.scrollY > 20);
             }, { passive: true });
 
-            const sections = document.querySelectorAll('section[id]');
             const navLinks = document.querySelectorAll('.nav-links a');
             const observerNav = new IntersectionObserver(entries => {
                 entries.forEach(entry => {
@@ -1474,30 +1581,197 @@
                     }
                 });
             }, { rootMargin: '-25% 0px -65% 0px' });
-            sections.forEach(s => observerNav.observe(s));
+            document.querySelectorAll('main section[id]').forEach(s => observerNav.observe(s));
 
-            const revealObserver = new IntersectionObserver(entries => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add('active');
-                        revealObserver.unobserve(entry.target);
-                    }
+            /* Consultation modal */
+            const consultOverlay = document.getElementById('consultOverlay');
+            const consultForm = document.getElementById('consultForm');
+            const conditionField = document.getElementById('conditionField');
+            const cName = document.getElementById('cName');
+            const cCondition = document.getElementById('cCondition');
+            const cRegion = document.getElementById('cRegion');
+            const cNote = document.getElementById('cNote');
+            const segBtns = document.querySelectorAll('[data-consult-mode]');
+            let consultMode = 'patient';
+
+            cCondition.innerHTML = SPECIALTIES.map(s => `<option value="${s.id}">${s.option}</option>`).join('');
+            cRegion.innerHTML = [
+                ...BRANCHES.map(b => `<option value="${b.id}">${b.option}</option>`),
+                `<option value="other">Other / Remote Advisory</option>`
+            ].join('');
+
+            const setMode = (mode) => {
+                consultMode = mode;
+                segBtns.forEach(b => {
+                    const active = b.dataset.consultMode === mode;
+                    b.classList.toggle('active', active);
+                    b.setAttribute('aria-selected', String(active));
                 });
-            }, { threshold: 0.05, rootMargin: '0px 0px -30px 0px' });
-            document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
-        });
+                conditionField.style.display = mode === 'patient' ? 'grid' : 'none';
+            };
 
-        function openTab(evt, tabName) {
-            document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
-            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-            
-            const target = document.getElementById(tabName);
-            if (target) {
-                target.classList.add('active');
-                target.querySelectorAll('.reveal').forEach(el => el.classList.add('active'));
-            }
-            evt.currentTarget.classList.add('active');
-        }
+            const openConsult = (mode = 'patient', presetSpecId = null, presetBranchId = null) => {
+                setMode(mode);
+                if (presetSpecId) cCondition.value = presetSpecId;
+                if (presetBranchId) cRegion.value = presetBranchId;
+                consultOverlay.classList.add('open');
+                document.body.style.overflow = 'hidden';
+                cName.focus();
+            };
+
+            const closeConsult = () => {
+                consultOverlay.classList.remove('open');
+                document.body.style.overflow = '';
+            };
+
+            document.querySelectorAll('[data-open-consult]').forEach(el => {
+                el.addEventListener('click', () => openConsult(el.dataset.mode || 'patient'));
+            });
+            segBtns.forEach(b => b.addEventListener('click', () => setMode(b.dataset.consultMode)));
+            document.getElementById('consultClose').addEventListener('click', closeConsult);
+            consultOverlay.addEventListener('click', (e) => { if (e.target === consultOverlay) closeConsult(); });
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') {
+                    closeConsult();
+                    if (mobileNav.classList.contains('open')) toggleMenu(false);
+                }
+            });
+
+            const dispatchConsult = (channel) => {
+                if (!consultForm.reportValidity()) return;
+                const name = cName.value.trim();
+                const specText = cCondition.options[cCondition.selectedIndex]?.text || '';
+                const regionText = cRegion.options[cRegion.selectedIndex]?.text || '';
+                const note = cNote.value.trim();
+
+                const subject = consultMode === 'patient'
+                    ? `Consultation — ${specText} (${regionText})`
+                    : `Hospital Advisory Inquiry — ${name}`;
+                const bodyText = consultMode === 'patient'
+                    ? `Hello Dr. Shiva Kolli, I am ${name}. I would like to request a consultation for ${specText} at ${regionText}.${note ? ' Note: ' + note : ''}`
+                    : `Hello Dr. Shiva Kolli, I am reaching out on behalf of ${name} regarding hospital advisory / Newtons AI & Hospitals partnership (${regionText}).${note ? ' Note: ' + note : ''}`;
+
+                if (channel === 'whatsapp') {
+                    window.open(`https://wa.me/${CONTACT.waNumber}?text=${encodeURIComponent(bodyText)}`, '_blank', 'noopener');
+                } else {
+                    window.location.href = `mailto:${CONTACT.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(bodyText)}`;
+                }
+                closeConsult();
+            };
+            consultForm.addEventListener('submit', (e) => { e.preventDefault(); dispatchConsult('whatsapp'); });
+            document.getElementById('sendEmail').addEventListener('click', () => dispatchConsult('email'));
+
+            /* Render specialties switcher */
+            const specTabs = document.getElementById('specTabs');
+            const specPanel = document.getElementById('specPanel');
+            let activeSpecIdx = 0;
+
+            const renderSpecPanel = (s) => {
+                specPanel.setAttribute('aria-labelledby', `tab-${s.id}`);
+                specPanel.innerHTML = `
+                    <span class="section-eyebrow">${s.code}</span>
+                    <h3 class="spec-panel-title">${s.name}</h3>
+                    <p class="spec-panel-desc">${s.desc}</p>
+                    <div class="focus-grid">
+                        ${s.points.map(([t, d]) => `<div class="focus-item"><strong>${t}</strong><span>${d}</span></div>`).join('')}
+                    </div>
+                    <div class="spec-panel-foot">
+                        <span>${s.note}</span>
+                        <button type="button" class="btn btn-primary btn-sm" data-preset-id="${s.id}">Consult for ${s.name}</button>
+                    </div>
+                `;
+                specPanel.querySelector('[data-preset-id]').addEventListener('click', (e) => {
+                    openConsult('patient', e.currentTarget.dataset.presetId);
+                });
+            };
+
+            const selectSpec = (idx, focus = false) => {
+                activeSpecIdx = idx;
+                specTabs.querySelectorAll('.spec-btn').forEach((b, i) => {
+                    const selected = i === idx;
+                    b.setAttribute('aria-selected', String(selected));
+                    b.setAttribute('tabindex', selected ? '0' : '-1');
+                });
+                renderSpecPanel(SPECIALTIES[idx]);
+                if (focus) specTabs.querySelectorAll('.spec-btn')[idx].focus();
+            };
+
+            specTabs.innerHTML = SPECIALTIES.map((s, i) => `
+                <button type="button" class="spec-btn" role="tab" id="tab-${s.id}" aria-controls="specPanel" aria-selected="${i === 0}" tabindex="${i === 0 ? '0' : '-1'}" data-idx="${i}">
+                    <span>${s.name}</span>
+                </button>
+            `).join('');
+
+            specTabs.querySelectorAll('.spec-btn').forEach(btn => {
+                btn.addEventListener('click', () => selectSpec(Number(btn.dataset.idx)));
+                btn.addEventListener('keydown', (e) => {
+                    if (e.key === 'ArrowDown') { e.preventDefault(); selectSpec((activeSpecIdx + 1) % SPECIALTIES.length, true); }
+                    if (e.key === 'ArrowUp') { e.preventDefault(); selectSpec((activeSpecIdx - 1 + SPECIALTIES.length) % SPECIALTIES.length, true); }
+                });
+            });
+            renderSpecPanel(SPECIALTIES[0]);
+
+            /* Render 5 hospital branches & geolocation */
+            const branchListEl = document.getElementById('branchList');
+            const locStatusEl = document.getElementById('locStatus');
+
+            branchListEl.innerHTML = BRANCHES.map(b => `
+                <article class="branch-row" id="branch-${b.id}">
+                    <div>
+                        <div class="br-name-wrap">
+                            <h3 class="br-name">${b.name}</h3>
+                            <span class="br-state">${b.state}</span>
+                            <span class="br-closest">Closest</span>
+                        </div>
+                        <span class="br-dist" id="dist-${b.id}"></span>
+                    </div>
+                    <p class="br-addr">${b.addr}</p>
+                    <div class="br-actions">
+                        <a href="${b.link}" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Directions</a>
+                        <button type="button" class="btn btn-primary btn-sm" data-book-branch="${b.id}">Book</button>
+                    </div>
+                </article>
+            `).join('');
+
+            branchListEl.querySelectorAll('[data-book-branch]').forEach(btn => {
+                btn.addEventListener('click', () => openConsult('patient', null, btn.dataset.bookBranch));
+            });
+
+            const haversine = (lat1, lon1, lat2, lon2) => {
+                const R = 6371;
+                const dLat = (lat2 - lat1) * Math.PI / 180;
+                const dLon = (lon2 - lon1) * Math.PI / 180;
+                const a = Math.sin(dLat / 2) ** 2 +
+                          Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) *
+                          Math.sin(dLon / 2) ** 2;
+                return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+            };
+
+            document.getElementById('locateBtn').addEventListener('click', () => {
+                if (!navigator.geolocation) {
+                    showToast('Geolocation not supported on this device.');
+                    return;
+                }
+                locStatusEl.textContent = 'Detecting closest branch…';
+                navigator.geolocation.getCurrentPosition(pos => {
+                    let min = Infinity;
+                    let nearest = BRANCHES[0];
+                    BRANCHES.forEach(b => {
+                        const d = haversine(pos.coords.latitude, pos.coords.longitude, b.lat, b.lon);
+                        const el = document.getElementById(`dist-${b.id}`);
+                        if (el) el.textContent = `${d.toFixed(1)} km away`;
+                        if (d < min) { min = d; nearest = b; }
+                    });
+                    document.querySelectorAll('.branch-row').forEach(r => r.classList.remove('nearest'));
+                    document.getElementById(`branch-${nearest.id}`)?.classList.add('nearest');
+                    locStatusEl.innerHTML = `Closest center: <strong>${nearest.name}</strong> (${min.toFixed(1)} km)`;
+                }, () => {
+                    locStatusEl.innerHTML = 'Showing all 5 centers · Main hub: <strong>Nandigama</strong>';
+                    showToast('Enable location access to calculate distance.');
+                }, { timeout: 6000 });
+            });
+        });
     </script>
 </body>
 </html>
