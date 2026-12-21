@@ -4,18 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Newtons Ai & Hospitals | Hospital Management Software (HMS) & AI App for Doctors</title>
-    <meta name="description" content="Automatic Hospital Management Software (HMS) with AI Scribe, Doctor's AI App, and specialist care for Diabetes, Hypertension, Rheumatoid Arthritis, Anemia, CKD & Heart Failure across 5 centers in AP & Telangana.">
+    <meta name="description" content="Automatic Hospital Management Software (HMS) with AI Scribe, Doctor's AI App, and specialist care for Diabetes, Hypertension, Rheumatoid Arthritis, Anemia, CKD & Heart Failure across 5 centers in multiple states.">
     <meta name="keywords" content="Hospital Management Software, HMS, AI Scribe, Hospital Software, Newtons Ai, Newtons Hospitals, Dr. Shiva Kolli, Nandigama, Madhira, Kanchikacherla, Jaggayyapeta, Chandarlapadu, Diabetes, CKD, Heart Failure, AI Doctor App, Clinic Software">
     <meta name="author" content="Newtons Ai & Hospitals">
     <meta property="og:title" content="Newtons Ai & Hospitals | Hospital Management Software (HMS) & AI App for Doctors">
-    <meta property="og:description" content="Automatic HMS with AI Scribe, Doctor's AI App, and 5 hospital centers in Andhra Pradesh & Telangana led by Dr. Shiva Kolli.">
+    <meta property="og:description" content="Automatic HMS with AI Scribe, Doctor's AI App, and 5 hospital centers across multiple states led by Dr. Shiva Kolli.">
     <meta property="og:image" content="logo.png">
     <meta property="og:url" content="https://dr.newtons.in">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Newtons Ai & Hospitals">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Newtons Ai & Hospitals | Hospital Management Software (HMS) & AI App for Doctors">
-    <meta name="twitter:description" content="Automatic HMS with AI Scribe, Doctor's AI App, and 5 hospital centers in Andhra Pradesh & Telangana.">
+    <meta name="twitter:description" content="Automatic HMS with AI Scribe, Doctor's AI App, and 5 hospital centers across multiple states.">
     <meta name="twitter:image" content="logo.png">
     <script type="application/ld+json">
     {
@@ -226,25 +226,33 @@
 
         /* ========== HERO ========== */
         #hero {
-            padding-top: calc(var(--nav-height) + clamp(4rem, 9vw, 6.5rem));
+            padding-top: calc(var(--nav-height) + clamp(3rem, 7vw, 5rem));
             padding-bottom: clamp(3.5rem, 6vw, 5rem);
             text-align: center;
             background: var(--surface);
             border-bottom: 1px solid var(--border);
         }
         .hero-content { max-width: 660px; margin: 0 auto; }
+        .hero-logo-lg {
+            width: 64px;
+            height: 64px;
+            margin-bottom: 1.35rem;
+            border-radius: 14px;
+            border: 1px solid var(--border);
+            object-fit: contain;
+        }
         .hero-title {
-            font-size: clamp(2.15rem, 4.8vw, 3.25rem);
+            font-size: clamp(2.1rem, 4.8vw, 3.2rem);
             font-weight: 800;
             letter-spacing: -0.035em;
             line-height: 1.1;
-            margin-bottom: 1rem;
+            margin-bottom: 0.95rem;
         }
         .hero-subtitle {
-            font-size: clamp(1rem, 1.8vw, 1.12rem);
+            font-size: clamp(0.98rem, 1.8vw, 1.12rem);
             color: var(--text-muted);
             max-width: 500px;
-            margin: 0 auto 2.25rem;
+            margin: 0 auto 2.1rem;
         }
         .hero-primary-actions {
             display: flex;
@@ -262,7 +270,7 @@
             flex-wrap: wrap;
             justify-content: center;
             gap: 0.6rem;
-            margin-bottom: 2.75rem;
+            margin-bottom: 2.5rem;
         }
         .hero-secondary-links a {
             display: inline-flex;
@@ -275,6 +283,7 @@
             background: var(--bg);
             border: 1px solid var(--border-strong);
             border-radius: var(--radius-sm);
+            white-space: nowrap;
             transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
         }
         .hero-secondary-links a:hover {
@@ -379,6 +388,7 @@
             font-size: 0.86rem;
             cursor: pointer;
             font-family: inherit;
+            white-space: nowrap;
             transition: background-color 0.15s ease, color 0.15s ease;
         }
         .tab-btn.active { background: var(--surface); color: var(--heading); box-shadow: var(--shadow-sm); }
@@ -424,6 +434,7 @@
             padding: 0.35rem 0.85rem;
             border-radius: 6px;
             cursor: pointer;
+            white-space: nowrap;
             transition: background-color 0.15s ease, color 0.15s ease;
         }
         .curr-btn.active { background: var(--surface); color: var(--heading); box-shadow: var(--shadow-sm); }
@@ -750,6 +761,7 @@
             color: var(--text-muted);
             cursor: pointer;
             font-family: inherit;
+            white-space: nowrap;
         }
         .seg-btn.active { background: var(--accent); color: var(--accent-fg); }
         .field { display: grid; gap: 0.3rem; margin-bottom: 0.85rem; }
@@ -818,21 +830,51 @@
             .hero-primary-actions { flex-direction: column; max-width: 380px; margin-left: auto; margin-right: auto; }
             .hero-primary-actions .btn { width: 100%; }
             .tab-nav { width: 100%; }
-            .tab-btn { flex: 1; padding: 0.5rem 0.4rem; font-size: 0.8rem; }
+            .tab-btn {
+                flex: 1;
+                padding: 0.48rem 0.35rem;
+                font-size: clamp(0.72rem, 3.1vw, 0.84rem);
+            }
             .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
         }
         @media (max-width: 520px) {
+            .btn {
+                padding: 0.72rem 1rem;
+                font-size: clamp(0.8rem, 3.5vw, 0.88rem);
+            }
+            .btn-sm {
+                padding: 0.46rem 0.78rem;
+                font-size: clamp(0.74rem, 3.1vw, 0.82rem);
+            }
+            .hero-primary-actions .btn {
+                padding: 0.8rem 1rem;
+                font-size: clamp(0.82rem, 3.6vw, 0.92rem);
+            }
             .hero-secondary-links {
                 display: grid;
                 grid-template-columns: 1fr 1fr;
+                gap: 0.5rem;
                 max-width: 380px;
                 margin-left: auto;
                 margin-right: auto;
+            }
+            .hero-secondary-links a {
+                padding: 0.5rem 0.5rem;
+                font-size: clamp(0.72rem, 3.2vw, 0.82rem);
+            }
+            .seg-btn {
+                padding: 0.46rem 0.4rem;
+                font-size: clamp(0.74rem, 3.2vw, 0.82rem);
             }
             .focus-grid, .modal-actions { grid-template-columns: 1fr; }
             .container { padding: 0 1rem; }
             .split-card, .price-card, .modal-card { padding: 1.35rem; }
             .field input, .field select, .field textarea { font-size: 1rem; }
+        }
+        @media (max-width: 360px) {
+            .hero-secondary-links a { font-size: 0.7rem; padding: 0.48rem 0.35rem; }
+            .tab-btn { font-size: 0.69rem; padding: 0.45rem 0.25rem; }
+            .btn { font-size: 0.78rem; }
         }
 
         ::selection { background: var(--tonal-bg); color: var(--heading); }
@@ -895,8 +937,9 @@
         <!-- HERO -->
         <section id="hero">
             <div class="container hero-content">
+                <img src="logo.png" alt="Newtons Ai & Hospitals Logo" class="hero-logo-lg" width="64" height="64">
                 <h1 class="hero-title">Hospital Management Software &amp; Clinical AI</h1>
-                <p class="hero-subtitle">AI Scribe, lab sync, and automated billing—plus specialist care across 5 centers in Andhra Pradesh &amp; Telangana.</p>
+                <p class="hero-subtitle">Pharmacy-lab-reception sync, billing, AI doctor-scribe—plus specialist care across 5 centers in multiple states.</p>
 
                 <div class="hero-primary-actions">
                     <a href="https://hms.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
@@ -915,7 +958,7 @@
                 </div>
 
                 <div class="hero-trust">
-                    <span>5 Centers · AP &amp; TS</span>
+                    <span>5 Centers · Multiple States</span>
                     <span>10k+ Doctors</span>
                     <span>4.8 Rated</span>
                     <span>Private &amp; Secure</span>
@@ -938,9 +981,10 @@
                         <h3>Hospital Management (HMS)</h3>
                         <p class="sub-head">Runs your hospital smoothly from entry to discharge.</p>
                         <ul class="feature-list">
-                            <li><i class="fa-solid fa-check"></i><span>AI Scribe &amp; multilingual voice check-in</span></li>
-                            <li><i class="fa-solid fa-check"></i><span>Direct lab machine report sync</span></li>
-                            <li><i class="fa-solid fa-check"></i><span>Automatic medicine stock &amp; billing</span></li>
+                            <li><i class="fa-solid fa-check"></i><span>Automated lab and pharmacy billing and stock management</span></li>
+                            <li><i class="fa-solid fa-check"></i><span>AI Scribe and multilingual patient self-check-in</span></li>
+                            <li><i class="fa-solid fa-check"></i><span>Direct lab machine sync</span></li>
+                            <li><i class="fa-solid fa-check"></i><span>Automated insurance billing and claims</span></li>
                         </ul>
                         <a href="https://hms.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                             Open HMS <i class="fa-solid fa-arrow-right"></i>
@@ -1007,7 +1051,7 @@
                         <div class="step-item">
                             <span class="step-num">03</span>
                             <h4>Auto Stock &amp; Bill</h4>
-                            <p>Medicine stock updates automatically and one clear bill is ready at discharge.</p>
+                            <p>AI pulls drugs into the pharmacy directly from distributor bills—no manual entry needed. Medicine stock updates automatically and one clear bill is ready at discharge.</p>
                         </div>
                     </div>
                 </div>
@@ -1089,6 +1133,7 @@
                             <li><i class="fa-solid fa-check"></i> Direct lab machine sync</li>
                             <li><i class="fa-solid fa-check"></i> Smart treatment updates</li>
                             <li><i class="fa-solid fa-check"></i> Auto stock &amp; billing</li>
+                            <li><i class="fa-solid fa-check"></i> Automated insurance billing &amp; claims</li>
                         </ul>
                         <a href="https://hms.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Set Up Hospital HMS</a>
                     </div>
@@ -1137,7 +1182,7 @@
         <section id="locations">
             <div class="container">
                 <div class="section-header">
-                    <span class="section-eyebrow">5 Centers · AP &amp; Telangana</span>
+                    <span class="section-eyebrow">5 Centers · Multiple States</span>
                     <h2>Hospital Locations</h2>
                 </div>
 
@@ -1164,7 +1209,7 @@
         <section id="download" class="bg-surface">
             <div class="container cta-band">
                 <span class="section-eyebrow">Download</span>
-                <h2>Get the Doctor's App</h2>
+                <h2>Get Apps</h2>
                 <p>Use Newtons Ai on your phone, tablet, or desktop.</p>
                 <div class="cta-actions">
                     <a href="https://androidapps.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
@@ -1369,7 +1414,7 @@
 
         const SPECIALTIES = [
             {
-                id: 'diabetes', name: 'Diabetes', option: 'Diabetes', code: 'Metabolic Care',
+                id: 'diabetes', name: 'Diabetes', short: 'Diabetes', option: 'Diabetes', code: 'Metabolic Care',
                 desc: 'Individualized control of blood glucose and long-term metabolic risk — built for durable stability, complication prevention, and daily sustainability.',
                 points: [
                     ['Glycemic Optimization', 'Tailored regimen design and dose refinement aligned with daily routines.'],
@@ -1380,7 +1425,7 @@
                 note: 'Available across all 5 Newtons Hospitals branches'
             },
             {
-                id: 'ra', name: 'Rheumatoid Arthritis', option: 'Rheumatoid Arthritis', code: 'Autoimmune / Joint',
+                id: 'ra', name: 'Rheumatoid Arthritis', short: 'RA', option: 'Rheumatoid Arthritis', code: 'Autoimmune / Joint',
                 desc: 'Targeted diagnostic evaluation and structured long-term control of inflammatory joint disease — reducing pain, calming flares, and protecting mobility.',
                 points: [
                     ['Early Identification', 'Distinguishing inflammatory arthritis from degenerative wear.'],
@@ -1391,7 +1436,7 @@
                 note: 'Evidence-backed long-term autoimmune care'
             },
             {
-                id: 'hypertension', name: 'Hypertension', option: 'Hypertension', code: 'Cardiovascular Risk',
+                id: 'hypertension', name: 'Hypertension', short: 'Hypertension', option: 'Hypertension', code: 'Cardiovascular Risk',
                 desc: 'Precision blood pressure evaluation and control — including resistant or labile hypertension — integrated with heart, kidney, and vascular protection.',
                 points: [
                     ['Accurate Profiling', 'Correlating clinic readings with longitudinal home trends.'],
@@ -1402,7 +1447,7 @@
                 note: 'Cardiovascular & renal risk prevention'
             },
             {
-                id: 'anemia', name: 'Anemia', option: 'Anemia', code: 'Hematologic Care',
+                id: 'anemia', name: 'Anemia', short: 'Anemia', option: 'Anemia', code: 'Hematologic Care',
                 desc: 'Root-cause evaluation beyond surface hemoglobin values — identifying iron-deficiency, nutritional, chronic-disease, and complex overlapping drivers.',
                 points: [
                     ['Root-Cause Workup', 'Pinpointing deficiency, blood loss, or systemic contributors.'],
@@ -1413,7 +1458,7 @@
                 note: 'Acute & chronic anemia evaluation'
             },
             {
-                id: 'ckd', name: 'Chronic Kidney Disease (CKD)', option: 'Chronic Kidney Disease (CKD)', code: 'Renal Care',
+                id: 'ckd', name: 'Chronic Kidney Disease (CKD)', short: 'CKD', option: 'Chronic Kidney Disease (CKD)', code: 'Renal Care',
                 desc: 'Early detection and disciplined renal preservation protocols designed to slow progression, balance electrolytes, and ensure medication safety at every stage.',
                 points: [
                     ['Early Detection', 'Proactive screening in diabetes, hypertension, and high-risk adults.'],
@@ -1424,7 +1469,7 @@
                 note: 'Protective care across early to advanced CKD'
             },
             {
-                id: 'hf', name: 'Heart Failure', option: 'Heart Failure', code: 'Cardiac Care',
+                id: 'hf', name: 'Heart Failure', short: 'Heart Failure', option: 'Heart Failure', code: 'Cardiac Care',
                 desc: 'Guideline-directed care for chronic and decompensated heart failure — uniting stabilization, fluid balance, symptom relief, and structured recovery.',
                 points: [
                     ['Symptom Stabilization', 'Addressing breathlessness, fatigue, and fluid overload promptly.'],
@@ -1435,13 +1480,13 @@
                 note: 'OPD, inpatient & critical care coordination'
             },
             {
-                id: 'other', name: 'Complex Chronic Care', option: 'Other Major Chronic Health Issue', code: 'Multi-Morbidity',
+                id: 'other', name: 'Complex Chronic Care', short: 'Chronic Care', option: 'Other Major Chronic Health Issue', code: 'Multi-Morbidity',
                 desc: 'Unified adult medicine oversight where metabolic, cardiac, renal, autoimmune, and systemic conditions overlap — managed under one coherent plan.',
                 points: [
                     ['Unified Review', 'Reconciling multiple diagnoses and prescriptions into one plan.'],
                     ['Preventive Focus', 'Longitudinal surveillance catching deterioration early.'],
                     ['Complex Diagnostics', 'Structured clinical reasoning supported by Newtons AI insights.'],
-                    ['Hospital Readiness', 'Seamless escalation across all 5 AP & Telangana centers.']
+                    ['Hospital Readiness', 'Seamless escalation across all 5 centers.']
                 ],
                 note: 'Chief Consultant oversight for complex cases'
             }
@@ -1522,7 +1567,6 @@
                     return;
                 }
 
-                // Primary IP lookup, secondary fallback, then timezone fallback
                 let country = await fetchCountryCode('https://ipapi.co/json/', 'country_code');
                 if (!country) {
                     country = await fetchCountryCode('https://get.geojs.io/v1/ip/country.json', 'country');
@@ -1718,7 +1762,7 @@
                     </div>
                     <div class="spec-panel-foot">
                         <span>${s.note}</span>
-                        <button type="button" class="btn btn-primary btn-sm" data-preset-id="${s.id}">Consult for ${s.name}</button>
+                        <button type="button" class="btn btn-primary btn-sm" data-preset-id="${s.id}">Consult for ${s.short || s.name}</button>
                     </div>
                 `;
                 specPanel.querySelector('[data-preset-id]').addEventListener('click', (e) => {
