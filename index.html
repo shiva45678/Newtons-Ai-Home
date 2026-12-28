@@ -493,11 +493,22 @@
             flex-wrap: wrap;
             justify-content: center;
             gap: 0.75rem;
-            margin-bottom: 1.25rem;
+            margin-bottom: 0.75rem;
         }
         .hero-primary-actions .btn {
             padding: 0.85rem 1.5rem;
             font-size: 0.95rem;
+        }
+        .hero-mid-actions {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.75rem;
+            margin-bottom: 1.25rem;
+        }
+        .hero-mid-actions .btn {
+            padding: 0.7rem 1.35rem;
+            font-size: 0.9rem;
         }
         .hero-secondary-links {
             display: flex;
@@ -1061,8 +1072,10 @@
             .header-actions .theme-toggle { display: none; }
             .mobile-toggle { display: flex; }
             .pricing-grid { grid-template-columns: 1fr; max-width: 540px; }
-            .hero-primary-actions { flex-direction: column; max-width: 380px; margin-left: auto; margin-right: auto; }
-            .hero-primary-actions .btn { width: 100%; }
+            .hero-primary-actions,
+            .hero-mid-actions { flex-direction: column; max-width: 380px; margin-left: auto; margin-right: auto; }
+            .hero-primary-actions .btn,
+            .hero-mid-actions .btn { width: 100%; }
             .tab-nav { width: 100%; }
             .tab-btn {
                 flex: 1;
@@ -1083,6 +1096,10 @@
             .hero-primary-actions .btn {
                 padding: 0.8rem 1rem;
                 font-size: clamp(0.82rem, 3.6vw, 0.92rem);
+            }
+            .hero-mid-actions .btn {
+                padding: 0.68rem 1rem;
+                font-size: clamp(0.78rem, 3.4vw, 0.88rem);
             }
             .hero-secondary-links {
                 display: grid;
@@ -1184,9 +1201,14 @@
                     </a>
                 </div>
 
+                <div class="hero-mid-actions">
+                    <a href="https://hospital.newtons.in" target="_blank" rel="noopener" class="btn btn-secondary">
+                        Newtons Hospitals
+                    </a>
+                </div>
+
                 <div class="hero-secondary-links">
                     <a href="https://app.newtons.in">Doctor's AI App</a>
-                    <a href="https://hospital.newtons.in" target="_blank" rel="noopener">Newtons Hospitals</a>
                     <a href="https://cms.newtons.in" target="_blank" rel="noopener">Clinic Software</a>
                     <a href="https://neetpg.newtons.in" target="_blank" rel="noopener">NeetPG/SS</a>
                     <a href="#download">Download App</a>
